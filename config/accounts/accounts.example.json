@@ -1,0 +1,26 @@
+[
+  {
+    "account_number": 1,
+    "username": "your_first_account_handle",
+    "email": "your_first_account_email@example.com",
+    "password": "your_first_account_password",
+    "cookies_file": "config/cookies/account_1.json",
+    "user_id": "0000000000000000000",
+    "auth_token": "replace_with_real_auth_token_from_cookie",
+    "source": "byo",
+    "added_at": "2026-01-01",
+    "status": "ready"
+  },
+  {
+    "account_number": 2,
+    "username": "your_second_account_handle",
+    "email": "your_second_account_email@example.com",
+    "password": "your_second_account_password",
+    "cookies_file": "config/cookies/account_2.json",
+    "user_id": "0000000000000000000",
+    "auth_token": "replace_with_real_auth_token_from_cookie",
+    "source": "byo",
+    "added_at": "2026-01-01",
+    "status": "ready"
+  }
+]

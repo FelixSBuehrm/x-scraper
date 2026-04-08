@@ -1,0 +1,53 @@
+# --- Secrets (NEVER commit) ---
+config/accounts/accounts.json
+config/accounts/*.txt
+config/cookies/account_*.json
+!config/cookies/account_*.example.json
+!config/accounts/accounts.example.json
+.env
+.env.*
+!.env.example
+
+# --- Scraper outputs ---
+output/csv/*.csv
+output/logs/*.log
+output/bulk_progress.json
+*.jsonl
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# --- Virtual envs ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log

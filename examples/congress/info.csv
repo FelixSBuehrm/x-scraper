@@ -1,0 +1,1613 @@
+bioguide,govtrack,name,type,chamber,state,party,account_id,account_screen_name,account_type
+,,ASEAN Caucus,caucus,house,,N/A,899998766845100032,ASEANCaucus,office
+,,Blue Collar Caucus,caucus,house,,D,817097052375187457,BlueCollarDems,office
+,,Blue Dog Coalition,caucus,house,,D,224685124,HouseBlueDogs,office
+,,Congressional Antitrust Caucus,caucus,house,,D,951207213728698374,AntitrustCaucus,office
+,,Congressional Asian Pacific American Caucus,caucus,house,,D,192955168,CAPAC,office
+,,Congressional Black Caucus,caucus,house,,D,204966625,CBCPAC,campaign
+,,Congressional Black Caucus,caucus,house,,D,233783568,TheBlackCaucus,office
+,,Congressional Caucus on Black Women & Girls,caucus,house,,N/A,836297375647936518,CBWGCAUCUS,office
+,,Congressional Health Caucus,caucus,house,,R,20020575,HealthCaucus,office
+,,Congressional Pro-Choice Caucus,caucus,house,,D,809505942186455041,ProChoiceCaucus,office
+,,Congressional Progressive Caucus,caucus,house,,D,246088673,USProgressives,office
+,,Congressional Western Caucus,caucus,house,,R,144986277,westerncaucus,office
+,,Democracy Reform Task Force,caucus,house,,D,819992111407919104,House_DRTF,office
+,,Democratic Women's Caucus,caucus,house,,D,890675418780618753,DemWomenCaucus,office
+,,Financial Literacy Caucus,caucus,house,,N/A,1564057105,FinLitCaucus,office
+,,GOP Doctors Caucus,caucus,house,,R,119899270,gopdoccaucus,office
+,,Hispanic Caucus,caucus,house,,D,33530012,HispanicCaucus,office
+,,House Freedom Caucus,caucus,house,,R,562989744,conversations,office
+,,House Freedom Caucus,caucus,house,,R,2990729241,freedomcaucus,office
+,,House Liberty Caucus,caucus,house,,R,426862142,libertycaucus,office
+,,LGBT Equality Caucus,caucus,house,,D,1392282998,LGBTEqCaucus,office
+,,Maker Caucus,caucus,house,,N/A,2398066861,MakerCaucus,office
+,,Media Fairness Caucus,caucus,house,,R,819251374500278272,FairMediaCaucus,office
+,,New Democrat Coalition,caucus,house,,D,761783018,NewDemCoalition,office
+,,Pre-K Caucus,caucus,house,,N/A,739868998771322880,PreKCaucus,office
+,,Republican Study,caucus,house,,R,22528309,RepublicanStudy,office
+,,Republican Women's Policy Committee,caucus,house,,R,1322558402,LadiesGOP,office
+,,Safe Climate Caucus,caucus,house,,D,2792540601,caucusonclimate,office
+,,Sustainable Energy & Environment Coalition,caucus,house,,D,29205600,seec,office
+,,Term Limits Caucus,caucus,house,,N/A,874372521365319685,HouseTermLimits,office
+,,U.S. Japan Caucus,caucus,house,,N/A,4746326067,USJapanCaucus,office
+,,Working Forests Caucus,caucus,house,,N/A,905553685262069761,WorkingForests,office
+,,House Committee on Agriculture,committee,house,,,234573331,HouseAgGOP,office
+,,House Committee on Agriculture,committee,house,,,989317210463186946,HouseAgDems,office
+,,House Committee on Appropriations,committee,house,,,30912937,AppropsDems,office
+,,House Committee on Appropriations,committee,house,,,301549400,HouseAppropsGOP,office
+,,House Committee on Armed Services,committee,house,,,20192403,HASCRepublicans,office
+,,House Committee on Armed Services,committee,house,,,74294786,HASCDemocrats,office
+,,House Committee on Education and the Workforce,committee,house,,,7004382,EdLaborCmte,office
+,,House Committee on Education and the Workforce,committee,house,,,16424044,EdLaborGOP,office
+,,House Committee on Energy and Commerce,committee,house,,,30929600,EnergyCommerce,office
+,,House Committee on Energy and Commerce,committee,house,,,114756202,HouseCommerce,office
+,,House Committee on Financial Services,committee,house,,,42924141,FinancialCmte,office
+,,House Committee on Financial Services,committee,house,,,294084341,FSCDems,office
+,,House Committee on Foreign Affairs,committee,house,,,61206798,HouseForeign,office
+,,House Committee on Foreign Affairs,committee,house,,,75367781,HouseForeignGOP,office
+,,House Committee on Homeland Security,committee,house,,,208692908,HomelandDems,office
+,,House Committee on Homeland Security,committee,house,,,239964567,HomelandGOP,office
+,,House Committee on House Administration,committee,house,,,19716781,HouseAdm_Dems,office
+,,House Committee on House Administration,committee,house,,,224391627,HouseAdmnGOP,office
+,,House Committee on Natural Resources,committee,house,,,41445718,NatResources,office
+,,House Committee on Natural Resources,committee,house,,,247486443,NRDems,office
+,,House Committee on Oversight and Government Reform,committee,house,,,22508473,GOPoversight,office
+,,House Committee on Oversight and Government Reform,committee,house,,,31122582,OversightDems,office
+,,House Committee on Rules,committee,house,,,78369108,RulesReps,office
+,,House Committee on Rules,committee,house,,,855482971868069890,RulesDemocrats,office
+,,"House Committee on Science, Space, and Technology",committee,house,,,22053641,HouseScience,office
+,,"House Committee on Science, Space, and Technology",committee,house,,,23103488,housesciencegop,office
+,,House Committee on Small Business,committee,house,,,2978291435,HSBCgop,office
+,,House Committee on Small Business,committee,house,,,861611548250394624,HouseSmallBiz,office
+,,House Committee on Transportation and Infrastructure,committee,house,,,21684013,TransportDems,office
+,,House Committee on Transportation and Infrastructure,committee,house,,,35829796,TransportGOP,office
+,,House Committee on Veterans' Affairs,committee,house,,,151519500,VetAffairsDems,office
+,,House Committee on Veterans' Affairs,committee,house,,,282093902,HouseVetAffairs,office
+,,House Committee on Ways and Means,committee,house,,,12788332,WaysandMeansGOP,office
+,,House Committee on Ways and Means,committee,house,,,31128529,WaysMeansCmte,office
+,,House Committee on the Budget,committee,house,,,151963505,HouseBudgetDems,office
+,,House Committee on the Budget,committee,house,,,778700700696010754,housebudgetGOP,office
+,,House Committee on the Judiciary,committee,house,,,246357149,HouseJudiciary,office
+,,House Committee on the Judiciary,committee,house,,,1131917492,JudiciaryGOP,office
+,,House Select Committee on the Climate Crisis,committee,house,,,1109185600354242563,ClimateCrisis,office
+,,House Select Committee on the Modernization of Congress,committee,house,,,1105127249852936200,ModernizeCmte,office
+,,House Select Committee on the Modernization of Congress,committee,house,,,1108014862926528512,ModComGOP,office
+,,House Select Committee to Investigate the January 6th Attack on the United States Capitol,committee,house,,,1415384176593883137,January6thCmte,office
+,,House Select Subcommittee on the Coronavirus Crisis,committee,house,,,1257758638275473409,COVIDOversight,office
+,,House Select Subcommittee on the Coronavirus Crisis,committee,house,,,1261286876142604288,SelectGOP,office
+Y000033,400440,Don Young,member,house,AK,R,37007274,repdonyoung,office
+Y000033,400440,Don Young,member,house,AK,R,2559398984,DonYoungAK,campaign
+B001289,412601,Bradley Byrne,member,house,AL,R,42481696,BradleyByrne,campaign
+B001289,412601,Bradley Byrne,member,house,AL,R,2253968388,RepByrne,office
+M001212,456800,Felix Moore,member,house,AL,R,74054398,BarryMoore,campaign
+M001212,456800,Felix Moore,member,house,AL,R,1339006078688825344,RepBarryMoore,office
+P000609,412608,Gary Palmer,member,house,AL,R,2296943622,Palmer4Alabama,campaign
+P000609,412608,Gary Palmer,member,house,AL,R,2861616083,USRepGaryPalmer,office
+C001054,456799,Jerry Carl,member,house,AL,R,2237925464,CarlForAlabama,campaign
+C001054,456799,Jerry Carl,member,house,AL,R,1341091420439015424,RepJerryCarl,office
+R000591,412394,Martha Roby,member,house,AL,R,69086398,TeamRoby,campaign
+R000591,412394,Martha Roby,member,house,AL,R,224294785,MarthaRobyAL,office
+R000575,400341,Mike Rogers,member,house,AL,R,33977070,RepMikeRogersAL,office
+R000575,400341,Mike Rogers,member,house,AL,R,76069325,MikeRogersCamp,campaign
+B001274,412395,Mo Brooks,member,house,AL,R,68277792,Mobrooks,campaign
+B001274,412395,Mo Brooks,member,house,AL,R,237299871,RepMoBrooks,office
+A000055,400004,Robert Aderholt,member,house,AL,R,76452765,Robert_Aderholt,office
+A000055,400004,Robert Aderholt,member,house,AL,R,804359648,CongAderholt,campaign
+S001185,412396,Terri Sewell,member,house,AL,D,69326168,Sewell4Congress,campaign
+S001185,412396,Terri Sewell,member,house,AL,D,381152398,RepTerriSewell,office
+W000821,412610,Bruce Westerman,member,house,AR,R,342677019,bruce_westerman,campaign
+W000821,412610,Bruce Westerman,member,house,AR,R,1592481150,WestermanAR,campaign
+W000821,412610,Bruce Westerman,member,house,AR,R,2852998461,RepWesterman,office
+H001072,412609,French Hill,member,house,AR,R,1740229652,ElectFrench,campaign
+H001072,412609,French Hill,member,house,AR,R,2953974395,RepFrenchHill,office
+C001087,412400,Rick Crawford,member,house,AR,R,50918998,Crawford4Cong,campaign
+C001087,412400,Rick Crawford,member,house,AR,R,233693291,RepRickCrawford,office
+W000809,412402,Steve Womack,member,house,AR,R,112651673,womack4congress,campaign
+W000809,412402,Steve Womack,member,house,AR,R,234469322,rep_stevewomack,office
+R000600,412664,Amata Coleman Radewagen,member,house,AS,R,3026622545,RepAmata,office
+B001302,412683,Andy Biggs,member,house,AZ,R,816652616625168388,RepAndyBiggsAZ,office
+B001302,412683,Andy Biggs,member,house,AZ,R,702601370344402944,andybiggs4az,campaign
+K000368,412286,Ann Kirkpatrick,member,house,AZ,D,272004287,Ann_Kirkpatrick,campaign
+K000368,412286,Ann Kirkpatrick,member,house,AZ,D,1081240074946252801,RepKirkpatrick,office
+S001183,412399,David Schweikert,member,house,AZ,R,21509894,DavidSchweikert,campaign
+S001183,412399,David Schweikert,member,house,AZ,R,229197216,RepDavid,office
+L000589,412745,Debbie Lesko,member,house,AZ,R,34715823,DebbieLesko,campaign
+L000589,412745,Debbie Lesko,member,house,AZ,R,996094929733652481,RepDLesko,office
+S001211,412753,Greg Stanton,member,house,AZ,D,218292287,gregstantonaz,campaign
+S001211,412753,Greg Stanton,member,house,AZ,D,1080885078425784320,RepGregStanton,office
+G000565,412397,Paul Gosar,member,house,AZ,R,240760644,RepGosar,office
+G000565,412397,Paul Gosar,member,house,AZ,R,872148729184362497,DrPaulGosar,campaign
+G000551,400162,Raul Grijalva,member,house,AZ,D,28602948,RepRaulGrijalva,office
+G000551,400162,Raul Grijalva,member,house,AZ,D,135623073,standwithraul,campaign
+G000574,412612,Ruben Gallego,member,house,AZ,D,49217025,RubenGallego,campaign
+G000574,412612,Ruben Gallego,member,house,AZ,D,2966570782,RepRubenGallego,office
+O000171,412682,Tom O'Halleran,member,house,AZ,D,2573587962,TomOHalleran,campaign
+O000171,412682,Tom O'Halleran,member,house,AZ,D,808416682972770304,RepOHalleran,office
+F000448,400141,Trent Franks,member,house,AZ,R,24773493,RepTrentFranks,office
+S001150,400361,Adam Schiff,member,house,CA,D,29501253,RepAdamSchiff,office
+S001150,400361,Adam Schiff,member,house,CA,D,133028836,AdamSchiff,campaign
+L000579,412521,Alan Lowenthal,member,house,CA,D,562232053,alanlowenthal,campaign
+L000579,412521,Alan Lowenthal,member,house,CA,D,1055730738,RepLowenthal,office
+B001287,412512,Ami Bera,member,house,CA,D,43986986,BeraForCongress,campaign
+B001287,412512,Ami Bera,member,house,CA,D,950783972,RepBera,office
+E000215,400124,Anna Eshoo,member,house,CA,D,249348006,RepAnnaEshoo,office
+E000215,400124,Anna Eshoo,member,house,CA,D,482713734,Eshoo4Congress,campaign
+L000551,400237,Barbara Lee,member,house,CA,D,248735463,RepBarbaraLee,office
+L000551,400237,Barbara Lee,member,house,CA,D,414436134,BLeeForCongress,campaign
+S000344,400371,Brad Sherman,member,house,CA,D,30216513,BradSherman,office
+S000344,400371,Brad Sherman,member,house,CA,D,494291143,BradSherman4SFV,campaign
+C001128,456866,Connie Conway,member,house,CA,R,4040924358,cconway157,campaign
+C001128,456866,Connie Conway,member,house,CA,R,1544718378987933703,RepConnieConway,office
+R000409,400343,Dana Rohrabacher,member,house,CA,R,19139963,DanaRohrabacher,campaign
+R000409,400343,Dana Rohrabacher,member,house,CA,R,831483464,RepRohrabacher,office
+I000056,400196,Darrell Issa,member,house,CA,R,22509548,DarrellIssa,office
+I000056,400196,Darrell Issa,member,house,CA,R,63650107,repdarrellissa,campaign
+V000129,412515,David Valadao,member,house,CA,R,36676406,dgvaladao,campaign
+V000129,412515,David Valadao,member,house,CA,R,1128514404,RepDavidValadao,office
+N000181,400297,Devin Nunes,member,house,CA,R,54412900,DevinNunes,office
+N000181,400297,Devin Nunes,member,house,CA,R,344972339,RepDevinNunes,office
+N000181,400297,Devin Nunes,member,house,CA,R,2851579030,DevinGNunes,campaign
+M001163,400663,Doris Matsui,member,house,CA,D,38254095,DorisMatsui,office
+M001163,400663,Doris Matsui,member,house,CA,D,169331127,Matsui4Congress,campaign
+L000578,412510,Doug LaMalfa,member,house,CA,R,19808819,DougLaMalfa,campaign
+L000578,412510,Doug LaMalfa,member,house,CA,R,1069124515,RepLaMalfa,office
+H001048,412283,Duncan Hunter,member,house,CA,R,1305596696,Rep_Hunter,office
+R000487,400348,Ed Royce,member,house,CA,R,182052260,EdRRoyce,campaign
+R000487,400348,Ed Royce,member,house,CA,R,246769138,RepEdRoyce,office
+S001193,412514,Eric Swalwell,member,house,CA,D,377609596,ericswalwell,campaign
+S001193,412514,Eric Swalwell,member,house,CA,D,942156122,RepSwalwell,office
+C001123,412757,Gil Cisneros,member,house,CA,D,1080986167003230208,RepGilCisneros,office
+C001123,412757,Gil Cisneros,member,house,CA,D,876894308309147650,GilCisnerosCA,campaign
+N000179,400290,Grace Napolitano,member,house,CA,D,161411080,gracenapolitano,office
+N000179,400290,Grace Napolitano,member,house,CA,D,4895651115,grace4congress,campaign
+R000616,412759,Harley Rouda,member,house,CA,D,27789237,HarleyRouda,campaign
+R000616,412759,Harley Rouda,member,house,CA,D,1075080722241736704,RepHarley,office
+S001175,412259,Jackie Speier,member,house,CA,D,24913074,RepSpeier,office
+S001175,412259,Jackie Speier,member,house,CA,D,521731529,JackieSpeier,campaign
+H001068,412511,Jared Huffman,member,house,CA,D,334894942,JaredHuffman,campaign
+H001068,412511,Jared Huffman,member,house,CA,D,1071102246,RepHuffman,office
+O000019,456801,Jay Obernolte,member,house,CA,R,272482466,JayObernolte,office
+O000019,456801,Jay Obernolte,member,house,CA,R,1291597452357771264,TeamObernolte,campaign
+D000612,412403,Jeff Denham,member,house,CA,R,21346398,JeffDenham,campaign
+D000612,412403,Jeff Denham,member,house,CA,R,248699486,RepJeffDenham,office
+M001166,412189,Jerry McNerney,member,house,CA,D,176512266,jerrymcnerney,campaign
+M001166,412189,Jerry McNerney,member,house,CA,D,385429543,RepMcNerney,office
+C001059,400618,Jim Costa,member,house,CA,D,245451804,RepJimCosta,office
+G000585,412739,Jimmy Gomez,member,house,CA,D,398193180,JimmyGomezCA,campaign
+G000585,412739,Jimmy Gomez,member,house,CA,D,2371339658,RepJimmyGomez,office
+P000613,412685,Jimmy Panetta,member,house,CA,D,4228409359,JimmyPanetta,campaign
+P000613,412685,Jimmy Panetta,member,house,CA,D,796736612554117120,RepJimmyPanetta,office
+G000559,412382,John Garamendi,member,house,CA,D,18907463,JohnGaramendi,campaign
+G000559,412382,John Garamendi,member,house,CA,D,88806753,RepGaramendi,office
+H001090,412754,Josh Harder,member,house,CA,D,438665212,JoshHarder,campaign
+H001090,412754,Josh Harder,member,house,CA,D,1080851152151953410,RepJoshHarder,office
+V000130,412522,Juan Vargas,member,house,CA,D,1260172386,RepJuanVargas,office
+V000130,412522,Juan Vargas,member,house,CA,D,1036705065745010688,JuanVargas4CA,campaign
+C001080,412379,Judy Chu,member,house,CA,D,193732179,RepJudyChu,office
+C001080,412379,Judy Chu,member,house,CA,D,793208286,JudyChuCampaign,campaign
+B001285,412516,Julia Brownley,member,house,CA,D,44251742,JuliaBrownley,campaign
+B001285,412516,Julia Brownley,member,house,CA,D,1243902714,RepBrownley,office
+B001270,412404,Karen Bass,member,house,CA,D,113494390,KarenBassLA,campaign
+B001270,412404,Karen Bass,member,house,CA,D,239949176,RepKarenBass,office
+H001087,412756,Katie Hill,member,house,CA,D,1068273911224094721,RepKatieHill,office
+H001087,412756,Katie Hill,member,house,CA,D,839226269627621376,KatieHill4CA,campaign
+P000618,412758,Katie Porter,member,house,CA,D,617266600,katieporteroc,campaign
+P000618,412758,Katie Porter,member,house,CA,D,1081222837459996672,RepKatiePorter,office
+C000059,400057,Ken Calvert,member,house,CA,R,22545491,KenCalvert,office
+C000059,400057,Ken Calvert,member,house,CA,R,138553197,TeamCalvert,campaign
+M001165,412190,Kevin McCarthy,member,house,CA,R,15428227,kevinomccarthy,campaign
+M001165,412190,Kevin McCarthy,member,house,CA,R,19739126,GOPLeader,office
+S001156,400355,Linda Sanchez,member,house,CA,D,312134473,RepLindaSanchez,office
+S001156,400355,Linda Sanchez,member,house,CA,D,917408119222923264,LindaTSanchez,campaign
+C001110,412688,Lou Correa,member,house,CA,D,815985039485837312,RepLouCorrea,office
+C001110,412688,Lou Correa,member,house,CA,D,746481056145018880,voteloucorrea,campaign
+R000486,400347,Lucille Roybal-Allard,member,house,CA,D,479872233,RepRoybalAllard,office
+R000486,400347,Lucille Roybal-Allard,member,house,CA,D,878301212025782272,LRAforCongress,campaign
+D000623,412613,Mark DeSaulnier,member,house,CA,D,30252303,MarkDeSaulnier,campaign
+D000623,412613,Mark DeSaulnier,member,house,CA,D,2968007206,RepDeSaulnier,office
+T000472,412520,Mark Takano,member,house,CA,D,316165422,MarkTakano,campaign
+T000472,412520,Mark Takano,member,house,CA,D,1037321378,RepMarkTakano,office
+W000187,400422,Maxine Waters,member,house,CA,D,36686040,RepMaxineWaters,office
+W000187,400422,Maxine Waters,member,house,CA,D,3166120541,MaxineWaters,campaign
+S001135,456803,Michelle Steel,member,house,CA,R,1343740146630451200,RepSteel,office
+S001135,456803,Michelle Steel,member,house,CA,R,1122934522134315009,MichelleSteelCA,campaign
+G000061,456792,Mike Garcia,member,house,CA,R,1114694580232904704,ElectMikeGarcia,campaign
+G000061,456792,Mike Garcia,member,house,CA,R,1262531473057423361,repmikegarcia,office
+L000593,412760,Mike Levin,member,house,CA,D,14573926,MikeLevin,campaign
+L000593,412760,Mike Levin,member,house,CA,D,1072134139560620033,RepMikeLevin,office
+T000460,400403,Mike Thompson,member,house,CA,D,303861808,RepThompson,office
+T000460,400403,Mike Thompson,member,house,CA,D,3612420317,Mike_CA05,campaign
+W000820,412618,Mimi Walters,member,house,CA,R,47798449,RepMimiWalters,office
+W000820,412618,Mimi Walters,member,house,CA,R,2327941633,MimiWaltersCA,campaign
+P000197,400314,Nancy Pelosi,member,house,CA,D,15764644,SpeakerPelosi,office
+P000197,400314,Nancy Pelosi,member,house,CA,D,2461810448,TeamPelosi,campaign
+B001300,412687,Nanette Barragan,member,house,CA,D,303633791,Nanette4CA,campaign
+B001300,412687,Nanette Barragan,member,house,CA,D,816833925456789505,RepBarragan,office
+T000474,412617,Norma Torres,member,house,CA,D,236279233,NormaJTorres,office
+T000474,412617,Norma Torres,member,house,CA,D,2409478435,Norma4Congress,campaign
+C001094,412513,Paul Cook,member,house,CA,R,57177310,joinpaulcook,campaign
+C001094,412513,Paul Cook,member,house,CA,R,1074412920,ColPaulCookRet,office
+A000371,412615,Pete Aguilar,member,house,CA,D,41533245,aguilarpete,campaign
+A000371,412615,Pete Aguilar,member,house,CA,D,3018670151,RepPeteAguilar,office
+A000371,412615,Pete Aguilar,member,house,CA,D,768489333393272832,PeteAguilar,campaign
+R000599,412519,Raul Ruiz,member,house,CA,D,409522947,Dr_RaulRuiz,campaign
+R000599,412519,Raul Ruiz,member,house,CA,D,1089859058,RepRaulRuizMD,office
+K000389,412684,Ro Khanna,member,house,CA,D,771152516,RoKhanna,campaign
+K000389,412684,Ro Khanna,member,house,CA,D,816298918468259841,RepRoKhanna,office
+C001112,412686,Salud Carbajal,member,house,CA,D,3237898542,carbajalsalud,campaign
+C001112,412686,Salud Carbajal,member,house,CA,D,816157667882373120,RepCarbajal,office
+J000305,456804,Sara Jacobs,member,house,CA,D,1656913327,SaraJacobsCA,campaign
+J000305,456804,Sara Jacobs,member,house,CA,D,1345103905869455361,RepSaraJacobs,office
+P000608,412523,Scott Peters,member,house,CA,D,292594517,ScottPetersSD,campaign
+P000608,412523,Scott Peters,member,house,CA,D,553863817,ScottPetersCA50,campaign
+P000608,412523,Scott Peters,member,house,CA,D,1135486501,RepScottPeters,office
+K000387,412614,Steve Knight,member,house,CA,R,2465187012,Knight4Congress,campaign
+K000387,412614,Steve Knight,member,house,CA,R,2974648323,SteveKnight25,office
+K000387,412614,Steve Knight,member,house,CA,R,1043914380478361600,teamknight25,campaign
+D000598,400097,Susan Davis,member,house,CA,D,432771620,RepSusanDavis,office
+C001124,412755,TJ Cox,member,house,CA,D,1080875913926139910,RepTjCox,office
+C001124,412755,TJ Cox,member,house,CA,D,882843534750961664,TJCoxCongress,campaign
+L000582,412616,Ted Lieu,member,house,CA,D,21059255,tedlieu,campaign
+L000582,412616,Ted Lieu,member,house,CA,D,3044993235,RepTedLieu,office
+M001177,412295,Tom McClintock,member,house,CA,R,15773898,tommcclintock,campaign
+M001177,412295,Tom McClintock,member,house,CA,R,50152441,RepMcClintock,office
+C001097,412517,Tony Cardenas,member,house,CA,D,1222257180,RepCardenas,office
+C001097,412517,Tony Cardenas,member,house,CA,D,2543742324,Tcardenas,campaign
+K000397,456802,Young Kim,member,house,CA,R,2355919591,YoungKimCA,campaign
+K000397,456802,Young Kim,member,house,CA,R,1344677401465397249,RepYoungKim,office
+L000397,400245,Zoe Lofgren,member,house,CA,D,267938462,RepZoeLofgren,office
+L000397,400245,Zoe Lofgren,member,house,CA,D,988858472132415489,ZoeLofgren,campaign
+D000197,400101,Diana DeGette,member,house,CO,D,28599820,RepDianaDeGette,office
+D000197,400101,Diana DeGette,member,house,CO,D,952540201,DeGette5280,campaign
+L000564,412191,Doug Lamborn,member,house,CO,R,583881540,DougLambornCD5,campaign
+L000564,412191,Doug Lamborn,member,house,CO,R,584012853,RepDLamborn,office
+P000593,412192,Ed Perlmutter,member,house,CO,D,20552026,RepPerlmutter,office
+P000593,412192,Ed Perlmutter,member,house,CO,D,105290638,Ed4Colorado,campaign
+P000598,412308,Jared Polis,member,house,CO,D,15361570,jaredpolis,office
+P000598,412308,Jared Polis,member,house,CO,D,463132556,RepJaredPolis,office
+C001121,412762,Jason Crow,member,house,CO,D,1080191866509901826,RepJasonCrow,office
+C001121,412762,Jason Crow,member,house,CO,D,851477335052140544,JasonCrowCO,campaign
+N000191,412761,Joe Neguse,member,house,CO,D,1542372750,JoeNeguse,campaign
+N000191,412761,Joe Neguse,member,house,CO,D,1078749802765139968,RepJoeNeguse,office
+B001297,412619,Ken Buck,member,house,CO,R,34959770,BuckForColorado,campaign
+B001297,412619,Ken Buck,member,house,CO,R,2862577383,RepKenBuck,office
+B000825,456805,Lauren Boebert,member,house,CO,R,1342989756611907584,RepBoebert,office
+B000825,456805,Lauren Boebert,member,house,CO,R,1201670995435646976,laurenboebert,campaign
+C001077,412271,Mike Coffman,member,house,CO,R,19407835,RepMikeCoffman,office
+C001077,412271,Mike Coffman,member,house,CO,R,112781983,coffmanforco,campaign
+T000470,412405,Scott Tipton,member,house,CO,R,18060563,ScottRTipton,campaign
+T000470,412405,Scott Tipton,member,house,CO,R,242873057,RepTipton,office
+E000293,412524,Elzabeth Esty,member,house,CT,D,325162736,ElizabethEstyCT,campaign
+E000293,412524,Elzabeth Esty,member,house,CT,D,1060984272,RepEsty,office
+H001081,412763,Jahana Hayes,member,house,CT,D,1082086081238102018,RepJahanaHayes,office
+H001081,412763,Jahana Hayes,member,house,CT,D,991721030631780354,JahanaHayesCT,campaign
+H001081,412763,Jahana Hayes,member,house,CT,D,4788702195,JahanaHayes,campaign
+H001047,412282,Jim Himes,member,house,CT,D,31611298,jahimes,office
+C001069,412193,Joe Courtney,member,house,CT,D,85396297,RepJoeCourtney,office
+C001069,412193,Joe Courtney,member,house,CT,D,183351637,JoeCourtneyCT,campaign
+L000557,400233,John B. Larson,member,house,CT,D,50452197,RepJohnLarson,office
+L000557,400233,John B. Larson,member,house,CT,D,155585373,JohnLarsonCT,campaign
+D000216,400103,Rosa DeLauro,member,house,CT,D,140519774,rosadelauro,office
+D000216,400103,Rosa DeLauro,member,house,CT,D,893496121,Rosa_DeLauro,campaign
+N000147,400295,Eleanor Holmes Norton,member,house,DC,D,23600262,EleanorNorton,office
+N000147,400295,Eleanor Holmes Norton,member,house,DC,D,338625847,eleanor4dc,campaign
+B001303,412689,Lisa Blunt Rochester,member,house,DE,D,4049197462,LisaBRochester,campaign
+B001303,412689,Lisa Blunt Rochester,member,house,DE,D,817050219007328258,RepLBR,office
+L000586,412693,Al Lawson,member,house,FL,D,88291132,AlLawsonJr,campaign
+L000586,412693,Al Lawson,member,house,FL,D,818472418620608512,RepAlLawsonJr,office
+H000324,400170,Alcee Hastings,member,house,FL,D,2348492935,alcee4congress,campaign
+H000324,400170,Alcee Hastings,member,house,FL,D,2433737761,RepHastingsFL,office
+P000599,412309,Bill Posey,member,house,FL,R,25086658,congbillposey,office
+P000599,412309,Bill Posey,member,house,FL,R,2750346912,PoseyCampaign,campaign
+M001199,412698,Brian Mast,member,house,FL,R,3170031728,BrianMastFL,campaign
+M001199,412698,Brian Mast,member,house,FL,R,814103950404239360,RepBrianMast,office
+D000032,456808,Byron Donalds,member,house,FL,R,96015533,ByronDonalds,campaign
+D000032,456808,Byron Donalds,member,house,FL,R,1343968646050283522,RepDonaldsPress,office
+C001107,412621,Carlos Curbelo,member,house,FL,R,1177437224,CLCurbelo,campaign
+C001107,412621,Carlos Curbelo,member,house,FL,R,2853309155,RepCurbelo,office
+G000593,456809,Carlos Gimenez,member,house,FL,R,1343679195034103808,RepCarlos,office
+G000593,456809,Carlos Gimenez,member,house,FL,R,1217185399166074885,CarlosGimenezFL,campaign
+C001111,412697,Charlie Crist,member,house,FL,D,38970940,CharlieCrist,campaign
+C001111,412697,Charlie Crist,member,house,FL,D,816030424778543104,RepCharlieCrist,office
+W000806,412410,Daniel Webster,member,house,FL,R,136526394,WebsterCongress,campaign
+W000806,412410,Daniel Webster,member,house,FL,R,281540744,RepWebster,office
+S001200,412695,Darren Soto,member,house,FL,D,1730030220,DarrenSoto,campaign
+S001200,412695,Darren Soto,member,house,FL,D,818713465653051392,RepDarrenSoto,office
+M001207,412767,Debbie Mucarsel-Powell,member,house,FL,D,1080941062028447744,RepDMP,office
+M001207,412767,Debbie Mucarsel-Powell,member,house,FL,D,750046943905058816,DebbieforFL,campaign
+W000797,400623,Debbie Wasserman Schultz,member,house,FL,D,115979444,DWStweets,campaign
+W000797,400623,Debbie Wasserman Schultz,member,house,FL,D,1140648348,RepDWStweets,office
+R000593,412411,Dennis A. Ross,member,house,FL,R,33655490,RepDennisRoss,office
+S001206,412768,Donna Shalala,member,house,FL,D,1060584809095925762,RepShalala,office
+S001206,412768,Donna Shalala,member,house,FL,D,737719829579345920,DonnaShalala,campaign
+R000607,412699,Francis Rooney,member,house,FL,R,816111677917851649,RepRooney,office
+R000607,412699,Francis Rooney,member,house,FL,R,4433285713,FrancisRooney,campaign
+W000808,412412,Frederica Wilson,member,house,FL,D,234014087,RepWilson,office
+W000808,412412,Frederica Wilson,member,house,FL,D,3667668735,TeamFSWilson,campaign
+S001214,412766,Greg Steube,member,house,FL,R,21924842,gregsteube,campaign
+S001214,412766,Greg Steube,member,house,FL,R,1083125649609506816,RepGregSteube,office
+B001257,412250,Gus Bilirakis,member,house,FL,R,26051676,RepGusBilirakis,office
+B001257,412250,Gus Bilirakis,member,house,FL,R,95236960,Bilirakis,campaign
+R000435,400344,Ileana Ros-Lehtinen,member,house,FL,R,5511752,RosLehtinenCamp,campaign
+R000435,400344,Ileana Ros-Lehtinen,member,house,FL,R,14275291,RosLehtinen,office
+R000609,412692,John Rutherford,member,house,FL,R,828977216595849216,RepRutherfordFL,office
+R000609,412692,John Rutherford,member,house,FL,R,733672650120253440,JRutherfordFL,campaign
+C001039,456806,Katherine Cammack,member,house,FL,R,1344325638983987201,RepKatCammack,office
+C001039,456806,Katherine Cammack,member,house,FL,R,1214912699311837184,Kat_Cammack,campaign
+C001066,412195,Kathy Castor,member,house,FL,D,1880674038,USRepKCastor,office
+C001066,412195,Kathy Castor,member,house,FL,D,756123897783808000,KathyCastorFL,campaign
+F000462,412529,Lois Frankel,member,house,FL,D,349296252,LoisFrankel,campaign
+F000462,412529,Lois Frankel,member,house,FL,D,1077121945,RepLoisFrankel,office
+S000168,456810,Maria Salazar,member,house,FL,R,40282700,MaElviraSalazar,campaign
+S000168,456810,Maria Salazar,member,house,FL,R,1325928411689349120,RepMariaSalazar,office
+D000600,400108,Mario Diaz-Balart,member,house,FL,R,37094727,MarioDB,office
+D000600,400108,Mario Diaz-Balart,member,house,FL,R,374816353,MarioDBCamp,campaign
+G000578,412690,Matt Gaetz,member,house,FL,R,58579942,mattgaetz,campaign
+G000578,412690,Matt Gaetz,member,house,FL,R,818948638890217473,RepMattGaetz,office
+W000823,412764,Michael Waltz,member,house,FL,R,833673914,michaelgwaltz,campaign
+W000823,412764,Michael Waltz,member,house,FL,R,1082416697380913152,RepWaltzPress,office
+D000628,412691,Neal Dunn,member,house,FL,R,2288520312,DrNealDunn,campaign
+D000628,412691,Neal Dunn,member,house,FL,R,3433189197,DunnCampaign,campaign
+D000628,412691,Neal Dunn,member,house,FL,R,815952318487298048,DrNealDunnFL2,office
+D000621,412526,Ron DeSantis,member,house,FL,R,487297085,RonDeSantisFL,campaign
+D000621,412526,Ron DeSantis,member,house,FL,R,1058807868,RepDeSantis,office
+S001210,412765,Ross Spano,member,house,FL,R,605615715,RossSpano,campaign
+S001210,412765,Ross Spano,member,house,FL,R,1090328229548826627,RepRossSpano,office
+F000472,456807,Scott Franklin,member,house,FL,R,1343664721384398849,RepFranklin,office
+F000472,456807,Scott Franklin,member,house,FL,R,1247958910025203712,ScottFranklinFL,campaign
+C001127,456865,Sheila Cherfilus-McCormick,member,house,FL,D,988942485828308992,Sheila4Congress,campaign
+C001127,456865,Sheila Cherfilus-McCormick,member,house,FL,D,1484252226646421505,CongresswomanSC,office
+M001202,412694,Stephanie Murphy,member,house,FL,D,796183515998068736,RepStephMurphy,office
+M001202,412694,Stephanie Murphy,member,house,FL,D,745372686596120576,MurphyforFL,campaign
+D000610,412385,Ted Deutch,member,house,FL,D,65541270,TedDeutch,campaign
+D000610,412385,Ted Deutch,member,house,FL,D,82696064,TedforCongress,campaign
+D000610,412385,Ted Deutch,member,house,FL,D,137794015,RepTedDeutch,office
+Y000065,412525,Ted Yoho,member,house,FL,R,274164368,TedYoho,campaign
+Y000065,412525,Ted Yoho,member,house,FL,R,1071900114,RepTedYoho,office
+R000583,412311,Tom Rooney,member,house,FL,R,23970171,TomRooney,office
+R000583,412311,Tom Rooney,member,house,FL,R,68986943,Rooney4Congress,campaign
+D000627,412696,Val Demings,member,house,FL,D,3404875323,valdemings,campaign
+D000627,412696,Val Demings,member,house,FL,D,798973032362606600,RepValDemings,office
+B001260,412196,Vern Buchanan,member,house,FL,R,20467163,VernBuchanan,office
+B001260,412196,Vern Buchanan,member,house,FL,R,41403889,Vern2014,campaign
+C001116,456813,Andrew Clyde,member,house,GA,R,1357017361568694274,Rep_Clyde,office
+S001189,412417,Austin Scott,member,house,GA,R,31191969,AustinScott4GA,campaign
+S001189,412417,Austin Scott,member,house,GA,R,234797704,AustinScottGA08,office
+L000583,412624,Barry Loudermilk,member,house,GA,R,586191770,standwithbarry,campaign
+L000583,412624,Barry Loudermilk,member,house,GA,R,2914163523,RepLoudermilk,office
+C001103,412622,Buddy Carter,member,house,GA,R,295712099,Buddy_Carter,campaign
+C001103,412622,Buddy Carter,member,house,GA,R,1406691746,Carter4Congress,campaign
+C001103,412622,Buddy Carter,member,house,GA,R,2973870195,RepBuddyCarter,office
+B001312,456812,Carolyn Bourdeaux,member,house,GA,D,1343620645452595200,RepBourdeaux,office
+B001312,456812,Carolyn Bourdeaux,member,house,GA,D,881222783170228224,Carolyn4GA7,campaign
+S001157,400363,David Scott,member,house,GA,D,168673083,repdavidscott,office
+S001157,400363,David Scott,member,house,GA,D,170341758,Electdavidscott,campaign
+C001093,412531,Doug Collins,member,house,GA,R,343358379,CollinsforGA,campaign
+C001093,412531,Doug Collins,member,house,GA,R,1060487274,RepDougCollins,office
+F000465,412700,Drew Ferguson,member,house,GA,R,806583915012046854,RepDrewFerguson,office
+F000465,412700,Drew Ferguson,member,house,GA,R,694984534249594882,DrewFergusonGA,campaign
+J000288,412199,Hank Johnson,member,house,GA,D,24745957,RepHankJohnson,office
+J000288,412199,Hank Johnson,member,house,GA,D,97583689,ReElectHank,campaign
+H001071,412623,Jody Hice,member,house,GA,R,130003817,JodyHiceGA,campaign
+H001071,412623,Jody Hice,member,house,GA,R,2975091705,CongressmanHice,office
+L000287,400240,John Lewis,member,house,GA,D,29450962,repjohnlewis,office
+H001078,412737,Karen Handel,member,house,GA,R,15673703,karenhandel,campaign
+H001078,412737,Karen Handel,member,house,GA,R,1439768856,TeamHandel,campaign
+H001078,412737,Karen Handel,member,house,GA,R,911302336307490816,RepKHandel,office
+H001092,456795,Kwanza Hall,member,house,GA,D,8630792,kwanzahall,campaign
+M001208,412769,Lucy McBath,member,house,GA,D,332304361,lucymcbath_,campaign
+M001208,412769,Lucy McBath,member,house,GA,D,1082380458976051202,replucymcbath,office
+M001208,412769,Lucy McBath,member,house,GA,D,947956236804337664,lucymcbath,campaign
+G000596,456814,Marjorie Greene,member,house,GA,R,1344356576786866176,RepMTG,office
+G000596,456814,Marjorie Greene,member,house,GA,R,826065164504006657,mtgreenee,campaign
+W000788,456811,Nikema Williams,member,house,GA,D,36424664,NikemaWilliams,campaign
+W000788,456811,Nikema Williams,member,house,GA,D,1345461797361504259,RepNikema,office
+A000372,412625,Rick W. Allen,member,house,GA,R,385111151,rickallen,campaign
+A000372,412625,Rick W. Allen,member,house,GA,R,2964287128,RepRickAllen,office
+W000810,412416,Rob Woodall,member,house,GA,R,2382685057,RepRobWoodall,office
+W000810,412416,Rob Woodall,member,house,GA,R,4886662606,WoodallGA,campaign
+B000490,400030,Sanford Bishop,member,house,GA,D,249410485,SanfordBishop,office
+G000560,412388,Tom Graves,member,house,GA,R,24852012,TomGravesGA14,campaign
+G000560,412388,Tom Graves,member,house,GA,R,190328374,RepTomGraves,office
+S001204,412770,Michael San Nicolas,member,house,GU,D,346509049,GuamCongressman,office
+H001050,412418,Colleen Hanabusa,member,house,HI,D,28479007,ColleenHanabusa,campaign
+H001050,412418,Colleen Hanabusa,member,house,HI,D,235373000,RepHanabusa,office
+C001055,400069,Ed Case,member,house,HI,D,21737536,EdCaseHawaii,campaign
+C001055,400069,Ed Case,member,house,HI,D,1081350574589833221,RepEdCase,office
+K000396,456815,Kaialiʻi Kahele,member,house,HI,D,1351966874377056257,RepKahele,office
+K000396,456815,Kaialiʻi Kahele,member,house,HI,D,4863545294,kaikahele,campaign
+G000571,412532,Tulsi Gabbard,member,house,HI,D,26637348,TulsiGabbard,campaign
+G000571,412532,Tulsi Gabbard,member,house,HI,D,1064206014,TulsiPress,office
+F000467,412771,Abby Finkenauer,member,house,IA,D,1262017122,Abby4Iowa,campaign
+F000467,412771,Abby Finkenauer,member,house,IA,D,1081256295469068288,RepFinkenauer,office
+H001091,456816,Ashley Hinson,member,house,IA,R,18189966,hinsonashley,campaign
+H001091,456816,Ashley Hinson,member,house,IA,R,1340783304304410625,RepAshleyHinson,office
+A000378,412772,Cindy Axne,member,house,IA,D,1080865917377097728,RepCindyAxne,office
+A000378,412772,Cindy Axne,member,house,IA,D,867495243482058755,Axne4Congress,campaign
+L000565,412209,Dave Loebsack,member,house,IA,D,510516465,daveloebsack,office
+L000565,412209,Dave Loebsack,member,house,IA,D,583486767,DaveForIowa,campaign
+Y000066,412628,David Young,member,house,IA,R,314205957,RepDavidYoung,office
+Y000066,412628,David Young,member,house,IA,R,1458792192,YoungForIowa,campaign
+Y000066,412628,David Young,member,house,IA,R,730397976149925888,DavidYoungIA,campaign
+M001215,456817,Mariannette Miller-Meeks,member,house,IA,R,18131106,millermeeks,campaign
+M001215,456817,Mariannette Miller-Meeks,member,house,IA,R,1345807954604412929,RepMMM,office
+F000446,456818,Randy Feenstra,member,house,IA,R,23764160,RandyFeenstra,campaign
+F000446,456818,Randy Feenstra,member,house,IA,R,1345135363761852416,RepFeenstra,office
+B001294,412627,Rod Blum,member,house,IA,R,58842416,RodBlum,campaign
+B001294,412627,Rod Blum,member,house,IA,R,2965083477,RepRodBlum,office
+K000362,400220,Steve King,member,house,IA,R,48117116,SteveKingIA,office
+K000362,400220,Steve King,member,house,IA,R,194729373,KingforCongress,campaign
+S001148,400376,Mike Simpson,member,house,ID,R,76132891,CongMikeSimpson,office
+S001148,400376,Mike Simpson,member,house,ID,R,314223728,MikeSimpson4ID,campaign
+L000573,412419,Raul Labrador,member,house,ID,R,56944812,RaulLabrador4ID,campaign
+L000573,412419,Raul Labrador,member,house,ID,R,246341769,Raul_Labrador,office
+F000469,412773,Russ Fulcher,member,house,ID,R,172944579,RussFulcher,campaign
+F000469,412773,Russ Fulcher,member,house,ID,R,1078741899572240384,RepRussFulcher,office
+K000378,412421,Adam Kinzinger,member,house,IL,R,18004222,AdamKinzinger,campaign
+K000378,412421,Adam Kinzinger,member,house,IL,R,219429281,RepKinzinger,office
+F000454,412257,Bill Foster,member,house,IL,D,188403766,Foster4Congress,campaign
+F000454,412257,Bill Foster,member,house,IL,D,1080509366,RepBillFoster,office
+R000515,400350,Bobby Rush,member,house,IL,D,305216911,BobbyLRush,office
+R000515,400350,Bobby Rush,member,house,IL,D,493429193,BobbyLRushMC,campaign
+R000515,400350,Bobby Rush,member,house,IL,D,1197496992685051904,bobbyrushfor1st,campaign
+S001190,412534,Brad Schneider,member,house,IL,D,278005891,Schneider4IL10,campaign
+S001190,412534,Brad Schneider,member,house,IL,D,1071840474,RepSchneider,office
+B001286,412537,Cheri Bustos,member,house,IL,D,257180565,CheriBustos,campaign
+B001286,412537,Cheri Bustos,member,house,IL,D,1092979962,RepCheri,office
+G000586,412774,Chuy Garcia,member,house,IL,D,2847603597,ChuyChicago,campaign
+G000586,412774,Chuy Garcia,member,house,IL,D,1082427779583541248,RepChuyGarcia,office
+L000563,400630,Dan Lipinski,member,house,IL,D,1009269193,RepLipinski,office
+L000563,400630,Dan Lipinski,member,house,IL,D,950758571821629441,DanLipinski,campaign
+D000096,400093,Danny K. Davis,member,house,IL,D,789244177,RepDannyDavis,office
+D000096,400093,Danny K. Davis,member,house,IL,D,1217134603267399680,DannyKDavis7th,campaign
+L000585,412674,Darin LaHood,member,house,IL,R,3107996233,darinlahoodil,campaign
+L000585,412674,Darin LaHood,member,house,IL,R,3686482216,RepLaHood,office
+S001145,400360,Jan Schakowsky,member,house,IL,D,24195214,janschakowsky,office
+S001145,400360,Jan Schakowsky,member,house,IL,D,85896319,RepSchakowsky,campaign
+S000364,400373,John Shimkus,member,house,IL,R,15600527,RepShimkus,office
+S000364,400373,John Shimkus,member,house,IL,R,4490291893,JohnMShimkus,campaign
+U000040,412776,Lauren Underwood,member,house,IL,D,1080539438508400642,RepUnderwood,office
+U000040,412776,Lauren Underwood,member,house,IL,D,872156132688711681,LaurenUnderwood,campaign
+G000535,400163,Luis Gutiérrez,member,house,IL,D,36948268,RepGutierrez,office
+G000535,400163,Luis Gutiérrez,member,house,IL,D,322013313,LuisGutierrez,campaign
+N000192,456819,Marie Newman,member,house,IL,D,1270426374,newmarienewman,campaign
+N000192,456819,Marie Newman,member,house,IL,D,1343578440977494018,RepMarieNewman,office
+M001211,456820,Mary Miller,member,house,IL,R,1343656635907125250,RepMaryMiller,office
+M001211,456820,Mary Miller,member,house,IL,R,1180124969621168128,Miller_Congress,campaign
+B001295,412629,Mike Bost,member,house,IL,R,2282437802,BostForCongress,campaign
+B001295,412629,Mike Bost,member,house,IL,R,2964877294,RepBost,office
+Q000023,412331,Mike Quigley,member,house,IL,D,15949499,QuigleyCampaign,campaign
+Q000023,412331,Mike Quigley,member,house,IL,D,56864092,RepMikeQuigley,office
+R000580,412202,Peter Roskam,member,house,IL,R,20015903,PeterRoskam,office
+K000391,412701,Raja Krishnamoorthi,member,house,IL,D,62649021,RajaForCongress,campaign
+K000391,412701,Raja Krishnamoorthi,member,house,IL,D,814179031956488192,CongressmanRaja,office
+H001059,412422,Randy Hultgren,member,house,IL,R,78387677,RandyHultgren,campaign
+H001059,412422,Randy Hultgren,member,house,IL,R,237814920,RepHultgren,office
+K000385,412595,Robin Kelly,member,house,IL,D,38285038,RobinLynneKelly,campaign
+K000385,412595,Robin Kelly,member,house,IL,D,1339931490,RepRobinKelly,office
+D000619,412536,Rodney Davis,member,house,IL,R,586076955,ElectRodney,campaign
+D000619,412536,Rodney Davis,member,house,IL,R,993153006,RodneyDavis,office
+C001117,412775,Sean Casten,member,house,IL,D,66804351,SeanCasten,campaign
+C001117,412775,Sean Casten,member,house,IL,D,1083472286089396224,RepCasten,office
+C001117,412775,Sean Casten,member,house,IL,D,955598085526360064,VoteCasten,campaign
+C001072,412258,Andre Carson,member,house,IN,D,199325935,RepAndreCarson,office
+C001072,412258,Andre Carson,member,house,IN,D,267316393,Andre4Congress,campaign
+M001214,456821,Frank Mrvan,member,house,IN,D,1346205046036377601,RepMrvan,office
+P000615,412778,Greg Pence,member,house,IN,R,1082369392229400576,RepGregPence,office
+P000615,412778,Greg Pence,member,house,IN,R,890038958104735744,GregPenceIN,campaign
+W000813,412538,Jackie Walorski,member,house,IN,R,14562874,jackiewalorski,campaign
+W000813,412538,Jackie Walorski,member,house,IN,R,137172797,StandWithJackie,campaign
+W000813,412538,Jackie Walorski,member,house,IN,R,1065995022,RepWalorski,office
+B001307,412777,Jim Baird,member,house,IN,R,123563657,ElectJimBaird,campaign
+B001307,412777,Jim Baird,member,house,IN,R,1086316494450032640,repjimbaird,office
+B001299,412702,Jim Banks,member,house,IN,R,14836282,Jim_Banks,campaign
+B001299,412702,Jim Banks,member,house,IN,R,816131319033950208,RepJimBanks,office
+B001275,412427,Larry Bucshon,member,house,IN,R,80956768,DrLarryBucshon,campaign
+B001275,412427,Larry Bucshon,member,house,IN,R,234812598,RepLarryBucshon,office
+M001189,412540,Luke Messer,member,house,IN,R,23013996,LukeMesserIN,campaign
+M001189,412540,Luke Messer,member,house,IN,R,1045853744,RepLukeMesser,office
+V000108,400417,Pete Visclosky,member,house,IN,D,193872188,RepVisclosky,office
+V000108,400417,Pete Visclosky,member,house,IN,D,3282677347,TeamVisclosky,campaign
+B001284,412539,Susan Brooks,member,house,IN,R,344201516,SusanBrooksIN,campaign
+B001284,412539,Susan Brooks,member,house,IN,R,1074101017,SusanWBrooks,office
+R000592,412426,Todd Rokita,member,house,IN,R,17544524,ToddRokita,office
+R000592,412426,Todd Rokita,member,house,IN,R,110456022,ToddRokitaIN,campaign
+H001074,412703,Trey Hollingsworth,member,house,IN,R,3431000296,VoteForTrey,campaign
+H001074,412703,Trey Hollingsworth,member,house,IN,R,811986281177772032,RepTrey,office
+S000929,456822,Victoria Spartz,member,house,IN,R,1205364420,Victoria_Spartz,campaign
+S000929,456822,Victoria Spartz,member,house,IN,R,1344845201479663621,RepSpartz,office
+L000266,456824,Jacob LaTurner,member,house,KS,R,1345850704800468993,RepLaTurner,office
+L000266,456824,Jacob LaTurner,member,house,KS,R,1082329240681492481,JakeLaTurner,campaign
+Y000063,412430,Kevin Yoder,member,house,KS,R,26324609,KevinYoder,campaign
+Y000063,412430,Kevin Yoder,member,house,KS,R,252819642,RepKevinYoder,office
+J000290,412284,Lynn Jenkins,member,house,KS,R,19658173,RepLynnJenkins,office
+J000290,412284,Lynn Jenkins,member,house,KS,R,75378219,lynnjenkins,campaign
+E000298,412735,Ron Estes,member,house,KS,R,854715071116849157,RepRonEstes,office
+E000298,412735,Ron Estes,member,house,KS,R,722555010588872705,RonEstesKS,campaign
+D000629,412780,Sharice Davids,member,house,KS,D,1080516116395499522,repdavids,office
+D000629,412780,Sharice Davids,member,house,KS,D,950952511556538368,sharicedavids,campaign
+W000824,412779,Steve Watkins,member,house,KS,R,129259273,Steve4Kansas,campaign
+W000824,412779,Steve Watkins,member,house,KS,R,1080307235350241280,Rep_Watkins,office
+M000871,456823,Tracey Mann,member,house,KS,R,1345825008887721986,RepMann,office
+M000871,456823,Tracey Mann,member,house,KS,R,963463966944059394,TraceyMannKS,campaign
+B001282,412541,Andy Barr,member,house,KY,R,115186195,barrforcongress,campaign
+B001282,412541,Andy Barr,member,house,KY,R,1089334250,RepAndyBarr,office
+G000558,412278,Brett Guthrie,member,house,KY,R,114607567,brettguthrie,campaign
+G000558,412278,Brett Guthrie,member,house,KY,R,1908143071,RepGuthrie,office
+R000395,400340,Hal Rogers,member,house,KY,R,550401754,RepHalRogers,office
+R000395,400340,Hal Rogers,member,house,KY,R,1273612350197825536,HalRogersKY5,campaign
+C001108,412676,James Comer,member,house,KY,R,838462994,JamesComer,campaign
+C001108,412676,James Comer,member,house,KY,R,1274852794206388225,RepJamesComer,office
+Y000062,412211,John Yarmuth,member,house,KY,D,384913290,RepJohnYarmuth,office
+M001184,412503,Thomas Massie,member,house,KY,R,230973154,ThomasMassieKY,campaign
+M001184,412503,Thomas Massie,member,house,KY,R,975200486,RepThomasMassie,office
+M001184,412503,Thomas Massie,member,house,KY,R,1216059676372226049,MassieforKY,campaign
+R000588,412432,Cedric Richmond,member,house,LA,D,142419647,CedricRichmond,campaign
+R000588,412432,Cedric Richmond,member,house,LA,D,267854863,RepRichmond,office
+H001077,412705,Clay Higgins,member,house,LA,R,843636970538618880,RepClayHiggins,office
+H001077,412705,Clay Higgins,member,house,LA,R,1011053278304591872,CaptClayHiggins,campaign
+G000577,412631,Garret Graves,member,house,LA,R,587100576,garretgraves,campaign
+G000577,412631,Garret Graves,member,house,LA,R,2951574214,RepGarretGraves,office
+L000595,456859,Julia Letlow,member,house,LA,R,19039789,jbletlow,campaign
+L000595,456859,Julia Letlow,member,house,LA,R,1382395679700439041,repjulialetlow,office
+J000299,412706,Mike Johnson,member,house,LA,R,827279765287559171,RepMikeJohnson,office
+J000299,412706,Mike Johnson,member,house,LA,R,4849654052,MikeJohnson,campaign
+A000374,412630,Ralph Abraham,member,house,LA,R,2543008999,DocAbraham,campaign
+A000374,412630,Ralph Abraham,member,house,LA,R,2962891515,RepAbraham,office
+S001176,412261,Steve Scalise,member,house,LA,R,1209417007,SteveScalise,office
+S001176,412261,Steve Scalise,member,house,LA,R,2746741969,SteveScaliseGOP,campaign
+C001125,456860,Troy A. Carter,member,house,LA,D,18582998,troyc4Congress,campaign
+C001125,456860,Troy A. Carter,member,house,LA,D,3670296676,tcartersenate,campaign
+C001125,456860,Troy A. Carter,member,house,LA,D,1352760304271241218,RepTroyCarter,office
+P000617,412782,Ayanna Pressley,member,house,MA,D,31013444,AyannaPressley,campaign
+P000617,412782,Ayanna Pressley,member,house,MA,D,1080584229510172678,RepPressley,office
+K000375,412435,Bill Keating,member,house,MA,D,95546148,WilliamKeating,campaign
+K000375,412435,Bill Keating,member,house,MA,D,232992031,USRepKeating,office
+A000148,456825,Jake Auchincloss,member,house,MA,D,1330278736554582016,RepAuchincloss,office
+A000148,456825,Jake Auchincloss,member,house,MA,D,4870048156,JakeAuch,campaign
+M000312,400263,Jim McGovern,member,house,MA,D,128664931,McGovernMA,campaign
+M000312,400263,Jim McGovern,member,house,MA,D,242426145,RepMcGovern,office
+K000379,412543,Joseph Kennedy III,member,house,MA,D,461720085,joekennedy,campaign
+K000379,412543,Joseph Kennedy III,member,house,MA,D,1055907624,RepJoeKennedy,office
+C001101,412600,Katherine Clark,member,house,MA,D,23201727,TeamKClark,campaign
+C001101,412600,Katherine Clark,member,house,MA,D,2293131060,RepKClark,office
+T000482,412781,Lori Trahan,member,house,MA,D,17780920,latrahan,campaign
+T000482,412781,Lori Trahan,member,house,MA,D,1079802482640019456,RepLoriTrahan,office
+T000482,412781,Lori Trahan,member,house,MA,D,915975047545749504,LoriTrahanMA,campaign
+C001037,400063,Mike Capuano,member,house,MA,D,75785294,mikecapuano,campaign
+C001037,400063,Mike Capuano,member,house,MA,D,747806211983179776,RepMikeCapuano,office
+T000465,412254,Niki Tsongas,member,house,MA,D,124540457,ntsongas,campaign
+T000465,412254,Niki Tsongas,member,house,MA,D,242892689,nikiinthehouse,office
+N000015,400291,Richard Neal,member,house,MA,D,442824717,RepRichardNeal,office
+N000015,400291,Richard Neal,member,house,MA,D,555977812,NealForCongress,campaign
+M001196,412632,Seth Moulton,member,house,MA,D,248495200,sethmoulton,campaign
+M001196,412632,Seth Moulton,member,house,MA,D,3091316093,RepMoulton,office
+L000562,400249,Stephen Lynch,member,house,MA,D,130901013,RepLynch,campaign
+L000562,400249,Stephen Lynch,member,house,MA,D,310310133,RepStephenLynch,office
+H001052,412434,Andy Harris,member,house,MD,R,122713203,Harris4Congress,campaign
+H001052,412434,Andy Harris,member,house,MD,R,960962340,RepAndyHarrisMD,office
+B001304,412707,Anthony G. Brown,member,house,MD,D,1378000346,BrownforMD,campaign
+B001304,412707,Anthony G. Brown,member,house,MD,D,823552974253342721,RepAnthonyBrown,office
+T000483,412783,David Trone,member,house,MD,D,1080573351914061825,repdavidtrone,office
+T000483,412783,David Trone,member,house,MD,D,4851790919,davidjtrone,campaign
+R000576,400349,Dutch Ruppersberger,member,house,MD,D,305620929,Call_Me_Dutch,office
+R000576,400349,Dutch Ruppersberger,member,house,MD,D,757666785244119040,GoDutchForMD,campaign
+C000984,400090,Elijah Cummings,member,house,MD,D,787373558,RepCummings,office
+C000984,400090,Elijah Cummings,member,house,MD,D,1961794370,ReElectCummings,campaign
+R000606,412708,Jamie Raskin,member,house,MD,D,549579841,jamie_raskin,campaign
+R000606,412708,Jamie Raskin,member,house,MD,D,806906355214852096,RepRaskin,office
+D000620,412544,John Delaney,member,house,MD,D,426028646,JohnKDelaney,campaign
+D000620,412544,John Delaney,member,house,MD,D,937723303,RepJohnDelaney,office
+S001168,412212,John Sarbanes,member,house,MD,D,259364314,JohnSarbanes,campaign
+S001168,412212,John Sarbanes,member,house,MD,D,364415553,RepSarbanes,office
+M000687,407672,Kweisi Mfume,member,house,MD,D,1191327658124165123,Mfume4Congress,campaign
+M000687,407672,Kweisi Mfume,member,house,MD,D,1276209702322438148,RepKweisiMfume,office
+H000874,400189,Steny Hoyer,member,house,MD,D,22012091,LeaderHoyer,office
+H000874,400189,Steny Hoyer,member,house,MD,D,266719387,StenyHoyer,campaign
+P000611,412633,Bruce Poliquin,member,house,ME,R,35870854,BrucePoliquin,campaign
+P000611,412633,Bruce Poliquin,member,house,ME,R,2932617195,RepPoliquin,office
+P000597,412307,Chellie Pingree,member,house,ME,D,14984637,chelliepingree,office
+P000597,412307,Chellie Pingree,member,house,ME,D,1002275817227980800,PingreeForME,campaign
+G000592,412842,Jared Golden,member,house,ME,D,1080891667308298240,repgolden,office
+G000592,412842,Jared Golden,member,house,ME,D,900516768032202752,golden4congress,campaign
+L000592,412785,Andy Levin,member,house,MI,D,21061366,Andy_Levin,campaign
+L000592,412785,Andy Levin,member,house,MI,D,1080277407867772930,RepAndyLevin,office
+H001058,412437,Bill Huizenga,member,house,MI,R,23820360,billhuizenga,campaign
+H001058,412437,Bill Huizenga,member,house,MI,R,233949261,RepHuizenga,office
+J000303,412752,Brenda Jones,member,house,MI,D,1010616057932013571,VoteBrendaJones,campaign
+L000581,412638,Brenda Lawrence,member,house,MI,D,54300515,BrendaLLawrence,campaign
+L000581,412638,Brenda Lawrence,member,house,MI,D,2863006655,RepLawrence,office
+K000380,412546,Dan Kildee,member,house,MI,D,18674498,dankildee,campaign
+K000380,412546,Dan Kildee,member,house,MI,D,1045110018,RepDanKildee,office
+T000475,412636,Dave Trott,member,house,MI,R,2869746172,MIDaveTrott,office
+D000624,412637,Debbie Dingell,member,house,MI,D,2361650234,DebDingell,campaign
+D000624,412637,Debbie Dingell,member,house,MI,D,2970279814,RepDebDingell,office
+S001208,412784,Elissa Slotkin,member,house,MI,D,1078401427347857408,RepSlotkin,office
+S001208,412784,Elissa Slotkin,member,house,MI,D,860547911268139008,ElissaSlotkin,campaign
+U000031,400414,Fred Upton,member,house,MI,R,124224165,RepFredUpton,office
+U000031,400414,Fred Upton,member,house,MI,R,153507902,UptonForAllOfUs,campaign
+S001215,412786,Haley Stevens,member,house,MI,D,391445643,HaleyLive,campaign
+S001215,412786,Haley Stevens,member,house,MI,D,1076161611033968640,RepHaleyStevens,office
+B001301,412709,Jack Bergman,member,house,MI,R,815241612154417152,RepJackBergman,office
+B001301,412709,Jack Bergman,member,house,MI,R,751799352755052544,JackBergman_MI1,campaign
+C000714,400080,John Conyers,member,house,MI,D,138770045,RepJohnConyers,office
+C000714,400080,John Conyers,member,house,MI,D,266149840,johnconyersjr,campaign
+M001194,412634,John Moolenaar,member,house,MI,R,41198239,JohnMoolenaar,campaign
+M001194,412634,John Moolenaar,member,house,MI,R,2696643955,RepMoolenaar,office
+A000367,412438,Justin Amash,member,house,MI,L,233842454,justinamash,office
+A000367,412438,Justin Amash,member,house,MI,L,3359712531,teamamash,campaign
+A000367,412438,Justin Amash,member,house,MI,L,774742130329812992,amashoffice,office
+M001136,456827,Lisa McClain,member,house,MI,R,1344032292432437248,RepLisaMcClain,office
+M001136,456827,Lisa McClain,member,house,MI,R,1187551973173796866,LisaForCongress,campaign
+B001293,412635,Mike Bishop,member,house,MI,R,37945547,MikeBishopMI,campaign
+B001293,412635,Mike Bishop,member,house,MI,R,2485713498,ElectMikeBishop,campaign
+B001293,412635,Mike Bishop,member,house,MI,R,2914571740,RepMikeBishop,office
+M001201,412710,Paul Mitchell,member,house,MI,I,2432472228,PaulMitchell4us,campaign
+M001201,412710,Paul Mitchell,member,house,MI,I,811632636598910976,RepPaulMitchell,office
+M001186,456826,Peter Meijer,member,house,MI,R,1334164871420796928,RepMeijer,office
+M001186,456826,Peter Meijer,member,house,MI,R,1134953735980036096,VoteMeijer,campaign
+T000481,412787,Rashida Tlaib,member,house,MI,D,435331179,RashidaTlaib,campaign
+T000481,412787,Rashida Tlaib,member,house,MI,D,1079769536730140672,RepRashida,office
+L000263,400238,Sander Levin,member,house,MI,D,25781141,repsandylevin,office
+L000263,400238,Sander Levin,member,house,MI,D,705472141,Levin4Congress,campaign
+W000798,412213,Tim Walberg,member,house,MI,R,146099856,TimWalberg,campaign
+W000798,412213,Tim Walberg,member,house,MI,R,237862972,RepWalberg,office
+C001119,412789,Angie Craig,member,house,MN,D,411861905,AngieCraigMN,campaign
+C001119,412789,Angie Craig,member,house,MN,D,1080222360643485698,RepAngieCraig,office
+M001143,400259,Betty McCollum,member,house,MN,D,164414525,VoteBetty,campaign
+M001143,400259,Betty McCollum,member,house,MN,D,516880804,BettyMcCollum04,office
+P000258,400316,Collin Peterson,member,house,MN,D,115676070,collinpeterson,campaign
+P000616,412790,Dean Phillips,member,house,MN,D,39894447,deanbphillips,campaign
+P000616,412790,Dean Phillips,member,house,MN,D,1061310112013434882,RepDeanPhillips,office
+P000594,412303,Erik Paulsen,member,house,MN,R,17513304,ErikPaulsen,office
+P000594,412303,Erik Paulsen,member,house,MN,R,89001820,Erik_Paulsen,campaign
+O000173,412791,Ilhan Omar,member,house,MN,D,783792992,IlhanMN,campaign
+O000173,412791,Ilhan Omar,member,house,MN,D,1082334352711790593,Ilhan,office
+L000587,412711,Jason Lewis,member,house,MN,R,20934272,Jason2CD,campaign
+L000587,412711,Jason Lewis,member,house,MN,R,816047090849746945,RepJasonLewis,office
+H001088,412788,Jim Hagedorn,member,house,MN,R,1729773254,JimHagedornMN,campaign
+H001088,412788,Jim Hagedorn,member,house,MN,R,1083474782602125318,RepHagedorn,office
+E000288,412215,Keith Ellison,member,house,MN,D,14135426,keithellison,office
+E000288,412215,Keith Ellison,member,house,MN,D,45895089,EllisonCampaign,campaign
+F000470,456828,Michelle Fischbach,member,house,MN,R,1344375287484723205,RepFischbach,office
+F000470,456828,Michelle Fischbach,member,house,MN,R,1159929043816460288,FischbachMN7,campaign
+S001212,412792,Pete Stauber,member,house,MN,R,1075830599007510535,RepPeteStauber,office
+S001212,412792,Pete Stauber,member,house,MN,R,883069589722198018,PeteStauber,campaign
+N000127,408211,Rick Nolan,member,house,MN,D,1055685948,USRepRickNolan,office
+W000799,412214,Tim Walz,member,house,MN,D,1262814457,RepTimWalz,office
+E000294,412639,Tom Emmer,member,house,MN,R,72431423,tomemmer,campaign
+E000294,412639,Tom Emmer,member,house,MN,R,2914515430,RepTomEmmer,office
+E000294,412639,Tom Emmer,member,house,MN,R,3395523898,EMMERPAC,campaign
+W000812,412548,Ann Wagner,member,house,MO,R,219010139,AnnLWagner,campaign
+W000812,412548,Ann Wagner,member,house,MO,R,1051446626,RepAnnWagner,office
+L000576,412445,Billy Long,member,house,MO,R,21572351,auctnr1,campaign
+L000576,412445,Billy Long,member,house,MO,R,1444015610,USRepLong,office
+L000569,412292,Blaine Luetkemeyer,member,house,MO,R,1849261916,RepBlaine,office
+L000569,412292,Blaine Luetkemeyer,member,house,MO,R,2554870803,LuetkemeyerB,campaign
+B001224,456829,Cori Bush,member,house,MO,D,1002630999052865536,RepCori,office
+B001224,456829,Cori Bush,member,house,MO,D,4696552878,CoriBush,campaign
+C001061,400639,Emanuel Cleaver,member,house,MO,D,163570705,repcleaver,office
+C001061,400639,Emanuel Cleaver,member,house,MO,D,801478506,Vote4Cleaver,campaign
+S001195,412596,Jason Smith,member,house,MO,R,26653478,JasonSmithMO,campaign
+S001195,412596,Jason Smith,member,house,MO,R,1623308912,RepJasonSmith,office
+C001049,400074,Lacy Clay,member,house,MO,D,584912320,LacyClayMO1,campaign
+G000546,400158,Sam Graves,member,house,MO,R,29766367,RepSamGraves,office
+H001053,412444,Vicky Hartzler,member,house,MO,R,70799725,VickyHartzler,campaign
+H001053,412444,Vicky Hartzler,member,house,MO,R,237763317,RepHartzler,office
+H001053,412444,Vicky Hartzler,member,house,MO,R,752590435537739776,VickyHartzlerMO,campaign
+S001177,412312,Gregorio Sablan,member,house,MP,D,926446070812602371,Kilili_Sablan,office
+T000193,400402,Bennie Thompson,member,house,MS,D,82453460,BennieGThompson,office
+T000193,400402,Bennie Thompson,member,house,MS,D,1298346252673994752,BGThompsonMS,campaign
+H001045,412280,Gregg Harper,member,house,MS,R,23712174,GreggHarper,office
+H001045,412280,Gregg Harper,member,house,MS,R,86198852,HarperCampaign,campaign
+G000591,412793,Michael Guest,member,house,MS,R,1081243468327018496,RepMichaelGuest,office
+G000591,412793,Michael Guest,member,house,MS,R,953749679166156800,GuestCongress,campaign
+P000601,412443,Steven Palazzo,member,house,MS,R,116616867,StevenPalazzo,campaign
+P000601,412443,Steven Palazzo,member,house,MS,R,299883942,CongPalazzo,office
+K000388,412673,Trent Kelly,member,house,MS,R,3090076743,KellyforMS01,campaign
+K000388,412673,Trent Kelly,member,house,MS,R,3317799825,RepTrentKelly,office
+G000584,412736,Greg Gianforte,member,house,MT,R,26574496,gianforte,office
+G000584,412736,Greg Gianforte,member,house,MT,R,3420965229,GregForMontana,campaign
+R000103,456830,Matthew Rosendale,member,house,MT,R,1376252790,MattForMontana,campaign
+R000103,456830,Matthew Rosendale,member,house,MT,R,1344751420139040783,RepRosendale,office
+A000370,412607,Alma Adams,member,house,NC,D,1609364557,AlmaforCongress,campaign
+A000370,412607,Alma Adams,member,house,NC,D,2916086925,RepAdams,office
+B001311,412844,Dan Bishop,member,house,NC,R,1912799826,jdanbishop,campaign
+B001311,412844,Dan Bishop,member,house,NC,R,1176522535531360257,RepDanBishop,office
+C001104,456833,David Cawthorn,member,house,NC,R,1344007696555663360,RepCawthorn,office
+C001104,456833,David Cawthorn,member,house,NC,R,1207874097251639296,CawthornforNC,campaign
+P000523,400326,David Price,member,house,NC,D,155669457,RepDavidEPrice,office
+P000523,400326,David Price,member,house,NC,D,462134852,DPrice4Congress,campaign
+R000603,412641,David Rouzer,member,house,NC,R,127941167,DavidRouzer,campaign
+R000603,412641,David Rouzer,member,house,NC,R,834069080,RepDavidRouzer,office
+R000305,456831,Deborah Ross,member,house,NC,D,3806081652,DeborahRossNC,campaign
+R000305,456831,Deborah Ross,member,house,NC,D,1348683154815655940,RepDeborahRoss,office
+B001251,400616,G.K. Butterfield,member,house,NC,D,432676344,GKButterfield,office
+H001065,412553,George Holding,member,house,NC,R,334245076,GeorgeHolding,campaign
+H001065,412553,George Holding,member,house,NC,R,1058460818,RepHolding,office
+M001210,412845,Greg Murphy,member,house,NC,R,1173978070535024642,RepGregMurphy,office
+M001210,412845,Greg Murphy,member,house,NC,R,1100072194632237056,GregMurphyMD,campaign
+M001135,456832,Kathy Manning,member,house,NC,D,1337115670161608712,RepKManning,office
+M001135,456832,Kathy Manning,member,house,NC,D,936626346553413633,KathyManningNC,campaign
+M001187,412552,Mark Meadows,member,house,NC,R,368948092,TeamMeadows,campaign
+M001187,412552,Mark Meadows,member,house,NC,R,963480595,MarkMeadows,office
+M001187,412552,Mark Meadows,member,house,NC,R,975198558461800449,Ma_15855744287,campaign
+W000819,412670,Mark Walker,member,house,NC,R,436192442,Walker4NC,campaign
+W000819,412670,Mark Walker,member,house,NC,R,2966205003,RepMarkWalker,office
+M001156,400644,Patrick McHenry,member,house,NC,R,27676828,PatrickMcHenry,office
+M001156,400644,Patrick McHenry,member,house,NC,R,481437062,McHenryCampaign,campaign
+H001067,412550,Richard Hudson,member,house,NC,R,16874915,RepHudsonNC,campaign
+H001067,412550,Richard Hudson,member,house,NC,R,935033864,RepRichHudson,office
+P000606,412551,Robert Pittenger,member,house,NC,R,497094511,RobertPittenger,campaign
+P000606,412551,Robert Pittenger,member,house,NC,R,950328072,reppittenger,office
+B001305,412712,Ted Budd,member,house,NC,R,817138492614524928,RepTedBudd,office
+B001305,412712,Ted Budd,member,house,NC,R,720353279176081408,TedBuddNC,campaign
+F000450,400643,Virginia Foxx,member,house,NC,R,16256269,virginiafoxx,office
+F000450,400643,Virginia Foxx,member,house,NC,R,61608485,foxxforcongress,campaign
+J000255,400209,Walter B. Jones,member,house,NC,R,26778110,RepWalterJones,office
+J000255,400209,Walter B. Jones,member,house,NC,R,470498020,WalterJones2018,campaign
+A000377,412794,Kelly Armstrong,member,house,ND,R,1080515866255593472,RepArmstrongND,office
+A000377,412794,Kelly Armstrong,member,house,ND,R,964996994623311874,Armstrong_ND,campaign
+S001172,412217,Adrian Smith,member,house,NE,R,296245061,RepAdrianSmith,office
+B001298,412713,Don Bacon,member,house,NE,R,3109108467,DonJBacon,campaign
+B001298,412713,Don Bacon,member,house,NE,R,818975124460335106,RepDonBacon,office
+F000449,400640,Jeff Fortenberry,member,house,NE,R,18805303,JeffFortenberry,office
+F000449,400640,Jeff Fortenberry,member,house,NE,R,1257816581318598656,supportfortNE,campaign
+F000474,456868,Mike Flood,member,house,NE,R,1487156409028558849,Flood4Nebraska,campaign
+K000382,412557,Annie Kuster,member,house,NH,D,89992368,AnnMcLaneKuster,campaign
+K000382,412557,Annie Kuster,member,house,NH,D,1058717720,RepAnnieKuster,office
+S001170,412219,Carol Shea-Porter,member,house,NH,D,126171100,RepSheaPorter,office
+S001170,412219,Carol Shea-Porter,member,house,NH,D,154139987,TeamSheaPorter,campaign
+P000614,412795,Chris Pappas,member,house,NH,D,574799823,ChrisPappasNH,campaign
+P000614,412795,Chris Pappas,member,house,NH,D,1067748650485497862,RepChrisPappas,office
+P000614,412795,Chris Pappas,member,house,NH,D,986677467455901696,TeamPappasNH,campaign
+S001165,412186,Albio Sires,member,house,NJ,D,18696134,RepSires,office
+S001165,412186,Albio Sires,member,house,NJ,D,544553624,AlbioSiresNJ,campaign
+K000394,412797,Andy Kim,member,house,NJ,D,24215154,AndyKimNJ,campaign
+K000394,412797,Andy Kim,member,house,NJ,D,1078771848882593793,RepAndyKimNJ,office
+P000096,400309,Bill Pascrell,member,house,NJ,D,74508260,BillPascrell,office
+P000096,400309,Bill Pascrell,member,house,NJ,D,515736574,PascrellforNJ,campaign
+W000822,412644,Bonnie Watson Coleman,member,house,NJ,D,1473761198,Bonnie4Congress,campaign
+W000822,412644,Bonnie Watson Coleman,member,house,NJ,D,2968451607,RepBonnie,office
+S000522,400380,Chris Smith,member,house,NJ,R,1289319271,RepChrisSmith,office
+N000188,412606,Donald Norcross,member,house,NJ,D,2340948996,DonNorcross4NJ,campaign
+N000188,412606,Donald Norcross,member,house,NJ,D,3122099613,DonaldNorcross,office
+P000604,412506,Donald Payne Jr,member,house,NJ,D,571909015,DonaldPayneJr,campaign
+P000604,412506,Donald Payne Jr,member,house,NJ,D,1155335864,RepDonaldPayne,office
+L000554,400244,Frank LoBiondo,member,house,NJ,R,116489559,TeamLoBiondo,campaign
+L000554,400244,Frank LoBiondo,member,house,NJ,R,241207373,RepLoBiondo,office
+P000034,400308,Frank Pallone,member,house,NJ,D,31801993,FrankPallone,office
+P000034,400308,Frank Pallone,member,house,NJ,D,1265423480,pallonefornj,campaign
+V000133,412796,Jeff Van Drew,member,house,NJ,R,1083469084648505344,CongressmanJVD,office
+V000133,412796,Jeff Van Drew,member,house,NJ,R,935756923806343168,VanDrewForNJ,campaign
+V000133,412796,Jeff Van Drew,member,house,NJ,R,1468677099594698757,Congressman_JVD,office
+G000583,412714,Josh Gottheimer,member,house,NJ,D,431105217,JoshGottheimer,campaign
+G000583,412714,Josh Gottheimer,member,house,NJ,D,815310506596691968,RepJoshG,office
+L000567,412290,Leonard Lance,member,house,NJ,R,479430035,LeonardLanceNJ7,campaign
+L000567,412290,Leonard Lance,member,house,NJ,R,613725908,RepLanceNJ7,office
+S001207,412799,Mikie Sherrill,member,house,NJ,D,1577754348,MikieSherrill,campaign
+S001207,412799,Mikie Sherrill,member,house,NJ,D,1080569698536878081,RepSherrill,office
+F000372,400142,Rodney Frelinghuysen,member,house,NJ,R,1382011333,USRepRodney,office
+M001193,412643,Tom MacArthur,member,house,NJ,R,2343686814,tmac4congress,campaign
+M001193,412643,Tom MacArthur,member,house,NJ,R,2962994194,RepTomMacArthur,office
+M001203,412798,Tom Malinowski,member,house,NJ,D,1080898026418384897,RepMalinowski,office
+M001203,412798,Tom Malinowski,member,house,NJ,D,811239440916054016,Malinowski,campaign
+H001080,412800,Deb Haaland,member,house,NM,D,286476728,DebHaalandNM,campaign
+H001080,412800,Deb Haaland,member,house,NM,D,1080695666760929280,RepDebHaaland,office
+S001218,456861,Melanie Stansbury,member,house,NM,D,961359779003121665,MelanieforNM,campaign
+S001218,456861,Melanie Stansbury,member,house,NM,D,1404519992582942724,Rep_Stansbury,office
+L000580,412558,Michelle Lujan Grisham,member,house,NM,D,368472546,Michelle4NM,campaign
+L000580,412558,Michelle Lujan Grisham,member,house,NM,D,1061385474,RepLujanGrisham,office
+H001084,456834,Stella Herrell,member,house,NM,R,1344416719260016641,RepHerrell,office
+H001084,456834,Stella Herrell,member,house,NM,R,898787903609765890,Yvette4congress,campaign
+P000588,400313,Steve Pearce,member,house,NM,R,38978018,Pearce4NM,campaign
+P000588,400313,Steve Pearce,member,house,NM,R,235271965,RepStevePearce,office
+L000273,456835,Teresa Fernandez,member,house,NM,D,1345147845926670337,RepTeresaLF,office
+L000273,456835,Teresa Fernandez,member,house,NM,D,1128147829606600706,TeresaForNM,campaign
+T000484,412801,Xochitl Torres Small,member,house,NM,D,427872569,XochforCongress,campaign
+T000484,412801,Xochitl Torres Small,member,house,NM,D,1080830346915209216,RepTorresSmall,office
+T000468,412318,Dina Titus,member,house,NV,D,17907578,dinatitus,campaign
+T000468,412318,Dina Titus,member,house,NV,D,122174004,repdinatitus,office
+A000369,412500,Mark Amodei,member,house,NV,R,85689484,AmodeiForNevada,campaign
+A000369,412500,Mark Amodei,member,house,NV,R,402719755,MarkAmodeiNV2,office
+K000390,412716,Ruben Kihuen,member,house,NV,D,102178242,RubenKihuen,campaign
+K000390,412716,Ruben Kihuen,member,house,NV,D,816282029276938240,RepKihuen,office
+H001066,412559,Steven Horsford,member,house,NV,D,246478393,StevenHorsford,campaign
+H001066,412559,Steven Horsford,member,house,NV,D,389840566,RepHorsford,office
+L000590,412802,Susie Lee,member,house,NV,D,602919981,SusieLeeNV,campaign
+L000590,412802,Susie Lee,member,house,NV,D,1079061579973439488,RepSusieLee,office
+E000297,412718,Adriano Espaillat,member,house,NY,D,182217410,EspaillatNY,campaign
+E000297,412718,Adriano Espaillat,member,house,NY,D,1704971276,CongEspaillat,office
+E000297,412718,Adriano Espaillat,member,house,NY,D,817076257770835968,RepEspaillat,office
+O000172,412804,Alexandria Ocasio-Cortez,member,house,NY,D,138203134,AOC,campaign
+O000172,412804,Alexandria Ocasio-Cortez,member,house,NY,D,1079104563280527364,RepAOC,office
+O000172,412804,Alexandria Ocasio-Cortez,member,house,NY,D,1173995401147572224,aocenespanol,campaign
+G000597,456836,Andrew Garbarino,member,house,NY,R,1344349650447433729,RepGarbarino,office
+G000597,456836,Andrew Garbarino,member,house,NY,R,1222594021547290624,GarbarinoforNY,campaign
+B001308,412806,Anthony Brindisi,member,house,NY,D,915831762,ABrindisiNY,campaign
+B001308,412806,Anthony Brindisi,member,house,NY,D,1080978331535896576,RepBrindisi,office
+D000630,412805,Antonio Delgado,member,house,NY,D,1080485692298444800,repdelgado,office
+D000630,412805,Antonio Delgado,member,house,NY,D,829061809135030272,DelgadoforNY,campaign
+H001038,400641,Brian Higgins,member,house,NY,D,33576489,RepBrianHiggins,office
+H001038,400641,Brian Higgins,member,house,NY,D,57334424,Higgins4WNY,campaign
+M000087,400251,Carolyn Maloney,member,house,NY,D,119250381,CarolynBMaloney,campaign
+M000087,400251,Carolyn Maloney,member,house,NY,D,258900199,RepMaloney,office
+C001092,412563,Chris Collins,member,house,NY,R,557794383,CollinsNY27,campaign
+C001092,412563,Chris Collins,member,house,NY,R,1058256326,RepChrisCollins,office
+J000020,456793,Chris Jacobs,member,house,NY,R,1276232539510919168,RepJacobs,office
+J000020,456793,Chris Jacobs,member,house,NY,R,1129376438698807296,JacobsNY23,campaign
+T000478,412720,Claudia Tenney,member,house,NY,R,756285384,claudiatenney,campaign
+T000478,412720,Claudia Tenney,member,house,NY,R,797201048490430465,RepTenney,office
+D000625,412672,Dan Donovan,member,house,NY,R,3041543943,dandonovan_ny,campaign
+D000625,412672,Dan Donovan,member,house,NY,R,3353670647,RepDanDonovan,office
+E000179,400122,Eliot Engel,member,house,NY,D,164007407,RepEliotEngel,office
+E000179,400122,Eliot Engel,member,house,NY,D,1041879377586343936,TeamEngel,campaign
+S001196,412648,Elise Stefanik,member,house,NY,R,109579534,EliseStefanik,campaign
+S001196,412648,Elise Stefanik,member,house,NY,R,2962813893,RepStefanik,office
+M001188,412560,Grace Meng,member,house,NY,D,571214272,Grace4NY,campaign
+M001188,412560,Grace Meng,member,house,NY,D,1051127714,RepGraceMeng,office
+M001137,400271,Gregory Meeks,member,house,NY,D,22812754,RepGregoryMeeks,office
+M001137,400271,Gregory Meeks,member,house,NY,D,1092782048157331456,GregMeeksNYC,campaign
+J000294,412561,Hakeem Jeffries,member,house,NY,D,467823431,RepJeffries,office
+J000294,412561,Hakeem Jeffries,member,house,NY,D,479017220,hakeemjeffries,campaign
+B001223,456839,Jamaal Bowman,member,house,NY,D,1344389506963808264,RepBowman,office
+B001223,456839,Jamaal Bowman,member,house,NY,D,1138076821533155328,JamaalBowmanNY,campaign
+N000002,400289,Jerrold Nadler,member,house,NY,D,40302336,RepJerryNadler,office
+N000002,400289,Jerrold Nadler,member,house,NY,D,408816873,JerryNadler,campaign
+F000464,412719,John Faso,member,house,NY,R,3374540505,JohnFasoNy,campaign
+F000464,412719,John Faso,member,house,NY,R,815931811348017152,RepJohnFaso,office
+K000386,412649,John Katko,member,house,NY,R,2966765501,RepJohnKatko,office
+S000248,400366,Jose E. Serrano,member,house,NY,D,33563161,RepJoseSerrano,office
+S000248,400366,Jose E. Serrano,member,house,NY,D,755205760641077248,serranocongress,campaign
+C001038,400087,Joseph Crowley,member,house,NY,D,111635980,repjoecrowley,office
+C001038,400087,Joseph Crowley,member,house,NY,D,747248021889499141,JoeCrowleyforNY,campaign
+M001206,412749,Joseph Morelle,member,house,NY,D,106787853,JoeMorelle,office
+M001206,412749,Joseph Morelle,member,house,NY,D,977247448820305920,VoteMorelle,campaign
+M001206,412749,Joseph Morelle,member,house,NY,D,1064595993222615040,RepJoeMorelle,office
+R000602,412647,Kathleen Rice,member,house,NY,D,82423741,KathleenRice,campaign
+R000602,412647,Kathleen Rice,member,house,NY,D,2970462034,RepKathleenRice,office
+Z000017,412646,Lee Zeldin,member,house,NY,R,15874918,leezeldin,campaign
+Z000017,412646,Lee Zeldin,member,house,NY,R,2750127259,RepLeeZeldin,office
+S000480,400378,Louise Slaughter,member,house,NY,D,63169388,louiseslaughter,office
+S000480,400378,Louise Slaughter,member,house,NY,D,454016836,VoteLouiseNY,campaign
+R000613,412803,Max Rose,member,house,NY,D,1078692057940742144,RepMaxRose,office
+R000613,412803,Max Rose,member,house,NY,D,892491627088011264,MaxRose4NY,campaign
+J000306,456840,Mondaire Jones,member,house,NY,D,1345883634046279681,RepMondaire,office
+J000306,456840,Mondaire Jones,member,house,NY,D,872143958847045632,MondaireJones,campaign
+M000317,456837,Nicole Malliotakis,member,house,NY,R,757862089,NMalliotakis,campaign
+M000317,456837,Nicole Malliotakis,member,house,NY,R,1344750588026900481,RepMalliotakis,office
+L000480,400246,Nita Lowey,member,house,NY,D,221792092,NitaLowey,office
+L000480,400246,Nita Lowey,member,house,NY,D,733010480,Lowey4Congress,campaign
+V000081,400416,Nydia Velazquez,member,house,NY,D,164369297,NydiaVelazquez,office
+V000081,400416,Nydia Velazquez,member,house,NY,D,721127537674489856,ReElectNydia,campaign
+T000469,412319,Paul Tonko,member,house,NY,D,84119348,RepPaulTonko,office
+T000469,412319,Paul Tonko,member,house,NY,D,153865861,PaulTonko,campaign
+K000210,400219,Peter T. King,member,house,NY,R,18277655,RepPeteKing,office
+K000210,400219,Peter T. King,member,house,NY,R,1630397408,petekingcpg,campaign
+T000486,456838,Ritchie Torres,member,house,NY,D,1247612029,RitchieTorres,campaign
+T000486,456838,Ritchie Torres,member,house,NY,D,1276403757224546304,RepRitchie,office
+M001185,412562,Sean Maloney,member,house,NY,D,26283468,spmaloney,campaign
+M001185,412562,Sean Maloney,member,house,NY,D,1072467470,RepSeanMaloney,office
+S001201,412717,Thomas Suozzi,member,house,NY,D,18907639,Tom_Suozzi,campaign
+S001201,412717,Thomas Suozzi,member,house,NY,D,816705409486618624,RepTomSuozzi,office
+R000585,412393,Tom Reed,member,house,NY,R,63073834,TomReedCongress,campaign
+R000585,412393,Tom Reed,member,house,NY,R,252819323,TomReedNY23,office
+C001067,412221,Yvette Clarke,member,house,NY,D,240812994,RepYvetteClarke,office
+C001067,412221,Yvette Clarke,member,house,NY,D,550131748,VoteYvette,campaign
+G000588,412807,Anthony Gonzalez,member,house,OH,R,1054381765224210432,RepAGonzalez,office
+G000588,412807,Anthony Gonzalez,member,house,OH,R,900025544032624640,anthonygonzalez,campaign
+J000292,412460,Bill Johnson,member,house,OH,R,81207735,JohnsonLeads,campaign
+J000292,412460,Bill Johnson,member,house,OH,R,211530910,RepBillJohnson,office
+G000563,412463,Bob Gibbs,member,house,OH,R,77839894,Bob_Gibbs,campaign
+G000563,412463,Bob Gibbs,member,house,OH,R,234822928,RepBobGibbs,office
+L000566,412256,Bob Latta,member,house,OH,R,15394954,boblatta,office
+L000566,412256,Bob Latta,member,house,OH,R,93575832,latta4congress,campaign
+W000815,412564,Brad Wenstrup,member,house,OH,R,313719282,bradwenstrup,campaign
+W000815,412564,Brad Wenstrup,member,house,OH,R,518644221,RepBradWenstrup,office
+J000295,412566,David Joyce,member,house,OH,R,727242919,DaveJoyceOH14,campaign
+J000295,412566,David Joyce,member,house,OH,R,976969338,RepDaveJoyce,office
+J000289,412226,Jim Jordan,member,house,OH,R,18166778,Jim_Jordan,office
+J000289,412226,Jim Jordan,member,house,OH,R,2339415242,Votejimjordan,campaign
+R000586,412462,Jim Renacci,member,house,OH,R,236916916,RepJimRenacci,office
+R000586,412462,Jim Renacci,member,house,OH,R,2337241560,JimRenacci,campaign
+B001281,412565,Joyce Beatty,member,house,OH,D,582070020,JoyceBeatty,campaign
+B001281,412565,Joyce Beatty,member,house,OH,D,1531521632,RepBeatty,office
+F000455,412327,Marcia Fudge,member,house,OH,D,18829123,mlfudge,campaign
+F000455,412327,Marcia Fudge,member,house,OH,D,153486399,RepMarciaFudge,office
+K000009,400211,Marcy Kaptur,member,house,OH,D,480872337,Marcy_Kaptur,campaign
+K000009,400211,Marcy Kaptur,member,house,OH,D,581141508,RepMarcyKaptur,office
+C001126,456864,Mike Carey,member,house,OH,R,1393186215466254336,MikeCareyOH15,campaign
+C001126,456864,Mike Carey,member,house,OH,R,1457745193197780993,RepMikeCarey,office
+T000463,400411,Mike Turner,member,house,OH,R,51228911,RepMikeTurner,office
+T000463,400411,Mike Turner,member,house,OH,R,380498919,MikeTurnerOH,campaign
+T000462,400406,Pat Tiberi,member,house,OH,R,114749081,TeamTiberi,campaign
+T000462,400406,Pat Tiberi,member,house,OH,R,912608010,PatTiberi,office
+B001313,456863,Shontel Brown,member,house,OH,D,20609133,ShontelMBrown,campaign
+B001313,456863,Shontel Brown,member,house,OH,D,1456381091598700556,RepShontelBrown,office
+C000266,400071,Steve Chabot,member,house,OH,R,23775782,SteveChabot,campaign
+C000266,400071,Steve Chabot,member,house,OH,R,237750442,RepSteveChabot,office
+S001187,412461,Steve Stivers,member,house,OH,R,59536644,stevestivers,campaign
+S001187,412461,Steve Stivers,member,house,OH,R,211420609,RepSteveStivers,office
+R000577,400352,Tim Ryan,member,house,OH,D,13491312,RepTimRyan,office
+R000577,400352,Tim Ryan,member,house,OH,D,466532637,TimRyan,campaign
+B001306,412747,Troy Balderson,member,house,OH,R,603083228,Troy_Balderson,campaign
+B001306,412747,Troy Balderson,member,house,OH,R,1037341536592310272,RepBalderson,office
+D000626,412675,Warren Davidson,member,house,OH,R,742735530287304704,WarrenDavidson,office
+D000626,412675,Warren Davidson,member,house,OH,R,4624539143,Vote_Davidson,campaign
+L000491,400247,Frank Lucas,member,house,OK,R,242772524,RepFrankLucas,office
+L000491,400247,Frank Lucas,member,house,OK,R,389017497,FrankDLucas,campaign
+B001283,412567,Jim Bridenstine,member,house,OK,R,370828662,Bridenstine4OK,campaign
+B001283,412567,Jim Bridenstine,member,house,OK,R,1092757885,RepJBridenstine,office
+H001083,412808,Kendra Horn,member,house,OK,D,1083019402046513152,KendraSHorn,office
+H001083,412808,Kendra Horn,member,house,OK,D,880850093548687360,HornForCongress,campaign
+H001082,412748,Kevin Hern,member,house,OK,R,19168067,krhern,campaign
+H001082,412748,Kevin Hern,member,house,OK,R,1067818539179024386,repkevinhern,office
+M001190,412568,Markwayne Mullin,member,house,OK,R,366304362,MarkwayneMullin,campaign
+M001190,412568,Markwayne Mullin,member,house,OK,R,1060370282,RepMullin,office
+B000740,456841,Stephanie Bice,member,house,OK,R,32289500,stephaniebice,campaign
+B000740,456841,Stephanie Bice,member,house,OK,R,1344260196227555334,RepBice,office
+R000604,412650,Steve Russell,member,house,OK,R,2364258930,SteveRussellOK,campaign
+R000604,412650,Steve Russell,member,house,OK,R,2966758114,RepRussell,office
+C001053,400077,Tom Cole,member,house,OK,R,23124635,TomColeOK04,office
+C001053,400077,Tom Cole,member,house,OK,R,57438769,ColeForCongress,campaign
+B000668,456842,Cliff Bentz,member,house,OR,R,1345788865911656454,RepBentz,office
+B000668,456842,Cliff Bentz,member,house,OR,R,1216104257989963776,CliffBentz,campaign
+B000574,400033,Earl Blumenauer,member,house,OR,D,15954997,repblumenauer,campaign
+B000574,400033,Earl Blumenauer,member,house,OR,D,137823987,BlumenauerMedia,office
+W000791,400419,Greg Walden,member,house,OR,R,32010840,repgregwalden,office
+W000791,400419,Greg Walden,member,house,OR,R,180564322,gregwalden,campaign
+S001180,412315,Kurt Schrader,member,house,OR,D,20545793,RepSchrader,office
+S001180,412315,Kurt Schrader,member,house,OR,D,2696825456,VoteSchrader,campaign
+D000191,400100,Peter DeFazio,member,house,OR,D,195115786,DeFazio4Oregon,campaign
+D000191,400100,Peter DeFazio,member,house,OR,D,252249233,RepPeterDeFazio,office
+B001278,412501,Suzanne Bonamici,member,house,OR,D,558769636,RepBonamici,office
+S001154,409888,Bill Shuster,member,house,PA,R,22527499,RepBillShuster,office
+S001154,409888,Bill Shuster,member,house,PA,R,845746171,ShusterForPA9,campaign
+B001227,400047,Bob Brady,member,house,PA,D,148453195,RepBrady,office
+B001227,400047,Bob Brady,member,house,PA,D,496479814,BradyforPhilly,campaign
+B001296,412652,Brendan Boyle,member,house,PA,D,231108733,RepBrendanBoyle,campaign
+B001296,412652,Brendan Boyle,member,house,PA,D,4304448314,CongBoyle,office
+F000466,412721,Brian Fitzpatrick,member,house,PA,R,816303263586914304,RepBrianFitz,office
+F000466,412721,Brian Fitzpatrick,member,house,PA,R,4905487413,BrianFitzUSA,campaign
+D000604,400648,Charlie Dent,member,house,PA,R,132204008,DentforCongress,campaign
+D000604,400648,Charlie Dent,member,house,PA,R,242376736,RepCharlieDent,office
+H001085,412810,Chrissy Houlahan,member,house,PA,D,1052896620797460481,RepHoulahan,office
+H001085,412810,Chrissy Houlahan,member,house,PA,D,847098017274613761,HoulahanForPA,campaign
+L000588,412744,Conor Lamb,member,house,PA,D,984456621417000960,RepConorLamb,office
+L000588,412744,Conor Lamb,member,house,PA,D,855240223432769538,ConorLambPA,campaign
+M001204,412811,Dan Meuser,member,house,PA,R,1080574793630527505,RepMeuser,office
+M001204,412811,Dan Meuser,member,house,PA,R,903354645623566340,Meuser4Congress,campaign
+E000296,412677,Dwight Evans,member,house,PA,D,90639372,RepDwightEvans,office
+E000296,412677,Dwight Evans,member,house,PA,D,4069841354,DwightEvansPA,campaign
+K000395,412843,Fred Keller,member,house,PA,R,1136060761422405633,RepFredKeller,office
+K000395,412843,Fred Keller,member,house,PA,R,1092471059641700353,VoteFredKeller,campaign
+T000467,412317,Glenn Thompson,member,house,PA,R,18967498,CongressmanGT,office
+T000467,412317,Glenn Thompson,member,house,PA,R,304138251,GT_TeamGT,campaign
+R000610,412813,Guy Reschenthaler,member,house,PA,R,477223342,reschenthaler,campaign
+R000610,412813,Guy Reschenthaler,member,house,PA,R,4205133682,GReschenthaler,office
+J000302,412812,John Joyce,member,house,PA,R,1082311988926124036,RepJohnJoyce,office
+J000302,412812,John Joyce,member,house,PA,R,969328139485802496,JohnJoyceForPA,campaign
+R000598,412570,Keith Rothfus,member,house,PA,R,1155212191,KeithRothfus,office
+S001199,412722,Lloyd Smucker,member,house,PA,R,41417564,RepSmucker,office
+S001199,412722,Lloyd Smucker,member,house,PA,R,4212470319,LloydSmuckerPA,campaign
+B001269,412469,Lou Barletta,member,house,PA,R,93965901,louforsenate,campaign
+B001269,412469,Lou Barletta,member,house,PA,R,239871673,RepLouBarletta,office
+D000631,412809,Madeleine Dean,member,house,PA,D,567508925,RepDean,office
+D000631,412809,Madeleine Dean,member,house,PA,D,935717078966964228,MadeleineDean,campaign
+S001205,412750,Mary Scanlon,member,house,PA,D,961312723035394048,marygayscanlon,campaign
+S001205,412750,Mary Scanlon,member,house,PA,D,1067541214671577093,RepMGS,office
+C001090,412571,Matt Cartwright,member,house,PA,D,472315803,CartwrightPA,campaign
+C001090,412571,Matt Cartwright,member,house,PA,D,776664410,RepCartwright,office
+D000482,400114,Michael F. Doyle,member,house,PA,D,39249305,USRepMikeDoyle,office
+D000482,400114,Michael F. Doyle,member,house,PA,D,1214594041414868992,rep_doyle,campaign
+K000376,412465,Mike Kelly,member,house,PA,R,113763245,MikeKellyforPA,campaign
+K000376,412465,Mike Kelly,member,house,PA,R,935368364,MikeKellyPA,office
+M001181,412466,Pat Meehan,member,house,PA,R,103868633,PatMeehanPA,campaign
+M001181,412466,Pat Meehan,member,house,PA,R,248850174,RepMeehan,office
+C001106,412651,Ryan Costello,member,house,PA,R,2279592954,RyanACostello,campaign
+C001106,412651,Ryan Costello,member,house,PA,R,2953922782,RepRyanCostello,office
+C001106,412651,Ryan Costello,member,house,PA,R,984591359192522752,RyanCostello,office
+P000605,412569,Scott Perry,member,house,PA,R,18773159,RepScottPerry,office
+P000605,412569,Scott Perry,member,house,PA,R,1141369750821490688,PatriotsPerry,campaign
+W000826,412751,Susan Wild,member,house,PA,D,533324996,wildforcongress,campaign
+W000826,412751,Susan Wild,member,house,PA,D,1069636653353000962,RepSusanWild,office
+M001151,400285,Tim Murphy,member,house,PA,R,117777832,RepTimMurphy,office
+M001151,400285,Tim Murphy,member,house,PA,R,130929441,TimMurphyPA,campaign
+M001179,412468,Tom Marino,member,house,PA,R,116604329,Marino4Congress,campaign
+M001179,412468,Tom Marino,member,house,PA,R,240363117,RepTomMarino,office
+G000582,412723,Jenniffer Gonzalez,member,house,PR,R,400246874,Jenniffer,campaign
+G000582,412723,Jenniffer Gonzalez,member,house,PR,R,3857977018,JGO_2020,campaign
+G000582,412723,Jenniffer Gonzalez,member,house,PR,R,819744763020775425,RepJenniffer,office
+C001084,412470,David Cicilline,member,house,RI,D,23593446,davidcicilline,campaign
+C001084,412470,David Cicilline,member,house,RI,D,462143773,RepCicilline,office
+L000559,400230,Jim Langevin,member,house,RI,D,18909919,JimLangevin,office
+L000559,400230,Jim Langevin,member,house,RI,D,155654527,LangevinForRI,campaign
+D000615,412472,Jeff Duncan,member,house,SC,R,21048033,Duncan4Congress,campaign
+D000615,412472,Jeff Duncan,member,house,SC,R,240393970,RepJeffDuncan,office
+C000537,400075,Jim Clyburn,member,house,SC,D,188019606,WhipClyburn,office
+C000537,400075,Jim Clyburn,member,house,SC,D,2389877058,ClyburnSC06,campaign
+C001122,412814,Joe Cunningham,member,house,SC,D,1080198683713507335,RepCunningham,office
+C001122,412814,Joe Cunningham,member,house,SC,D,826589191412862976,JoeCunninghamSC,campaign
+W000795,400433,Joe Wilson,member,house,SC,R,15116570,TeamJoeWilson,campaign
+W000795,400433,Joe Wilson,member,house,SC,R,254082173,RepJoeWilson,office
+S000051,400607,Mark Sanford,member,house,SC,R,28423263,MarkSanford,campaign
+S000051,400607,Mark Sanford,member,house,SC,R,1499993378,RepSanfordSC,office
+M000194,456843,Nancy Mace,member,house,SC,R,1343597700542038017,RepNancyMace,office
+M000194,456843,Nancy Mace,member,house,SC,R,914815520842616834,NancyMace,campaign
+N000190,412738,Ralph Norman,member,house,SC,R,61886317,RalphNorman,campaign
+N000190,412738,Ralph Norman,member,house,SC,R,880480631108644864,RepRalphNorman,office
+R000597,412572,Tom Rice,member,house,SC,R,720672102,TomRiceSC7,campaign
+R000597,412572,Tom Rice,member,house,SC,R,1058345042,RepTomRice,office
+G000566,412473,Trey Gowdy,member,house,SC,R,237348797,TGowdySC,office
+G000566,412473,Trey Gowdy,member,house,SC,R,4807137388,gowdy4congress,campaign
+T000480,412815,William Timmons,member,house,SC,R,1079770852302958592,reptimmons,office
+T000480,412815,William Timmons,member,house,SC,R,958510641228275712,votetimmons,campaign
+J000301,412816,Dusty Johnson,member,house,SD,R,140529899,DustyJohnson,campaign
+J000301,412816,Dusty Johnson,member,house,SD,R,1074782372594413569,RepDustyJohnson,office
+N000184,412475,Kristi Noem,member,house,SD,R,114388293,KristiNoem,campaign
+N000184,412475,Kristi Noem,member,house,SD,R,235251868,RepKristiNoem,office
+F000459,412476,Chuck Fleischmann,member,house,TN,R,50036176,chuck4congress,campaign
+F000459,412476,Chuck Fleischmann,member,house,TN,R,235190657,RepChuck,office
+K000392,412724,David Kustoff,member,house,TN,R,317386234,DavidKustoff,campaign
+K000392,412724,David Kustoff,member,house,TN,R,816012124505931780,repdavidkustoff,office
+H001086,456844,Diana Harshbarger,member,house,TN,R,1345787285179162624,RepHarshbarger,office
+H001086,456844,Diana Harshbarger,member,house,TN,R,1237911282440982528,DHarshbargerTN1,campaign
+B001273,412478,Diane Black,member,house,TN,R,110545675,RepDianeBlack,office
+B001273,412478,Diane Black,member,house,TN,R,3303026415,DianeBlackTN,campaign
+C000754,400081,Jim Cooper,member,house,TN,D,22523087,repjimcooper,office
+C000754,400081,Jim Cooper,member,house,TN,D,600470774,coopforcongress,campaign
+D000533,400116,Jimmy Duncan,member,house,TN,R,1883356866,RepJohnDuncanJr,office
+R000612,412818,John Rose,member,house,TN,R,1081312310059253763,RepJohnRose,office
+R000612,412818,John Rose,member,house,TN,R,894940941039144962,JohnRoseforTN,campaign
+G000590,412819,Mark Green,member,house,TN,R,93412074,DrMarkGreen4TN,campaign
+G000590,412819,Mark Green,member,house,TN,R,1080477288955826176,RepMarkGreen,office
+R000582,412310,Phil Roe,member,house,TN,R,52503751,DrPhilRoe,office
+D000616,412477,Scott DesJarlais,member,house,TN,R,27775884,tndesjarlais,campaign
+D000616,412477,Scott DesJarlais,member,house,TN,R,235312723,DesJarlaisTN04,office
+C001068,412236,Steve Cohen,member,house,TN,D,34884583,ReElectCohen,campaign
+C001068,412236,Steve Cohen,member,house,TN,D,162069635,RepCohen,office
+B001309,412817,Tim Burchett,member,house,TN,R,353890966,timburchett,campaign
+B001309,412817,Tim Burchett,member,house,TN,R,1028854804087492613,RepTimBurchett,office
+G000553,400653,Al Green,member,house,TX,D,156333623,RepAlGreen,office
+G000553,400653,Al Green,member,house,TX,D,327625079,RepAlGreenTX,office
+P000048,456846,August Pfluger,member,house,TX,R,1341120751399809026,RepPfluger,office
+P000048,456846,August Pfluger,member,house,TX,R,1021216905795899392,AugustPfluger,campaign
+V000134,456850,Beth Van Duyne,member,house,TX,R,489856457,Bethvanduyne,campaign
+V000134,456850,Beth Van Duyne,member,house,TX,R,1339633259349745670,RepBethVanDuyne,office
+O000170,412575,Beto O'Rourke,member,house,TX,D,342863309,BetoORourke,campaign
+O000170,412575,Beto O'Rourke,member,house,TX,D,1134292500,RepBetoORourke,office
+F000461,412480,Bill Flores,member,house,TX,R,97171189,Flores4Congress,campaign
+F000461,412480,Bill Flores,member,house,TX,R,237312687,BillFloresTX,office
+F000460,412482,Blake Farenthold,member,house,TX,R,17896154,farenthold,office
+F000460,412482,Blake Farenthold,member,house,TX,R,92528463,Elect_Blake,campaign
+B001291,412655,Brian Babin,member,house,TX,R,2249022318,Babin4Congress,campaign
+B001291,412655,Brian Babin,member,house,TX,R,2929491549,RepBrianBabin,office
+R000614,412826,Chip Roy,member,house,TX,R,1257667158,chiproytx,campaign
+R000614,412826,Chip Roy,member,house,TX,R,1082790600292925440,RepChipRoy,office
+A000376,412828,Colin Allred,member,house,TX,D,346964561,ColinAllredTX,campaign
+A000376,412828,Colin Allred,member,house,TX,D,1078355119920562176,RepColinAllred,office
+C001120,412820,Dan Crenshaw,member,house,TX,R,1080894931311431682,RepDanCrenshaw,office
+C001120,412820,Dan Crenshaw,member,house,TX,R,930552552302792705,DanCrenshawTX,campaign
+J000126,400204,Eddie Bernice Johnson,member,house,TX,D,168502762,RepEBJ,office
+G000594,456849,Ernest Gonzales,member,house,TX,R,1343627416120532992,RepTonyGonzales,office
+G000594,456849,Ernest Gonzales,member,house,TX,R,1124044084669288450,TonyGonzales4TX,campaign
+V000132,412580,Filemon Vela,member,house,TX,D,790194992,FilemonVela,campaign
+V000132,412580,Filemon Vela,member,house,TX,D,1083448909,RepFilemonVela,office
+G000410,400160,Gene Green,member,house,TX,D,111635527,RepGeneGreen,office
+G000410,400160,Gene Green,member,house,TX,D,4615689368,GeneGreen29,campaign
+C001063,400657,Henry Cuellar,member,house,TX,D,210926192,RepCuellar,office
+C001063,400657,Henry Cuellar,member,house,TX,D,1239664741,CuellarCampaign,campaign
+E000071,456862,Jake Ellzey,member,house,TX,R,2178511998,JakeEllzey,campaign
+E000071,456862,Jake Ellzey,member,house,TX,R,1366523868253458437,RepEllzey,office
+H001036,400175,Jeb Hensarling,member,house,TX,R,18566912,RepHensarling,office
+H001036,400175,Jeb Hensarling,member,house,TX,R,837057216230354949,JebHensarling,campaign
+C001091,412576,Joaquin Castro,member,house,TX,D,231510077,JoaquinCastrotx,office
+C001091,412576,Joaquin Castro,member,house,TX,D,323440720,Castro4Congress,campaign
+A000375,412726,Jodey Arrington,member,house,TX,R,3609064098,JodeyArrington,campaign
+A000375,412726,Jodey Arrington,member,house,TX,R,816284664658874368,RepArrington,office
+B000213,400018,Joe Barton,member,house,TX,R,19929362,RepJoeBarton,office
+B000213,400018,Joe Barton,member,house,TX,R,481557101,Barton4Congress,campaign
+C001051,400068,John Carter,member,house,TX,R,18030431,JudgeCarter,office
+C001051,400068,John Carter,member,house,TX,R,81139286,RepJohnCarter,campaign
+C001051,400068,John Carter,member,house,TX,R,404355121,JudgeJohnCarter,campaign
+C001048,400089,John Culberson,member,house,TX,R,14904437,johnculberson,campaign
+C001048,400089,John Culberson,member,house,TX,R,24183358,CongCulberson,office
+R000601,412653,John Ratcliffe,member,house,TX,R,2196360306,RatcliffeTX4,campaign
+R000601,412653,John Ratcliffe,member,house,TX,R,2847221717,RepRatcliffe,office
+G000377,400157,Kay Granger,member,house,TX,R,161743731,RepKayGranger,office
+G000377,400157,Kay Granger,member,house,TX,R,3644923701,kay_granger,campaign
+M001158,400656,Kenny Marchant,member,house,TX,R,23976316,RepKenMarchant,office
+M001158,400656,Kenny Marchant,member,house,TX,R,93443168,MarchantforTX24,campaign
+B000755,400046,Kevin Brady,member,house,TX,R,19926675,RepKevinBrady,office
+B000755,400046,Kevin Brady,member,house,TX,R,570005456,bradyfortexas,campaign
+S000583,400381,Lamar Smith,member,house,TX,R,15856366,LamarSmithTX21,office
+S000583,400381,Lamar Smith,member,house,TX,R,1921735968,TexansforLamar,campaign
+G000589,412822,Lance Gooden,member,house,TX,R,412595957,RepLanceGooden,office
+G000589,412822,Lance Gooden,member,house,TX,R,1029094268542099457,Lancegooden,campaign
+F000468,412824,Lizzie Fletcher,member,house,TX,D,1075904377221722113,RepFletcher,office
+F000468,412824,Lizzie Fletcher,member,house,TX,D,857009033882083329,Lizzie4Congress,campaign
+D000399,400111,Lloyd Doggett,member,house,TX,D,153944899,RepLloydDoggett,office
+D000399,400111,Lloyd Doggett,member,house,TX,D,170111219,LloydDoggettTX,campaign
+G000552,400651,Louie Gohmert,member,house,TX,R,22055226,replouiegohmert,office
+G000552,400651,Louie Gohmert,member,house,TX,R,4827594804,LouieGohmertTX1,campaign
+T000238,400404,Mac Thornberry,member,house,TX,R,377534571,MacTXPress,office
+T000238,400404,Mac Thornberry,member,house,TX,R,1137590713,MacThornberry,campaign
+V000131,412579,Mark Veasey,member,house,TX,D,20688358,MarcVeasey,campaign
+V000131,412579,Mark Veasey,member,house,TX,D,1074129612,RepVeasey,office
+F000473,456867,Mayra Flores,member,house,TX,R,89469296,MayraFlores2022,campaign
+F000473,456867,Mayra Flores,member,house,TX,R,1538990997769707523,repmayraflores,office
+B001248,400052,Michael C. Burgess,member,house,TX,R,15751083,michaelcburgess,office
+B001248,400052,Michael C. Burgess,member,house,TX,R,1272912622942388229,DrBurgessTX,campaign
+C001115,412746,Michael Cloud,member,house,TX,R,23725826,michaeljcloud,campaign
+C001115,412746,Michael Cloud,member,house,TX,R,1039879658400112640,RepCloudTX,office
+M001157,400654,Michael McCaul,member,house,TX,R,26424123,RepMcCaul,office
+M001157,400654,Michael McCaul,member,house,TX,R,743601590,McCaulforTexas,campaign
+C001062,400655,Mike Conaway,member,house,TX,R,295685416,ConawayTX11,office
+F000246,456845,Patrick Fallon,member,house,TX,R,256157258,FallonForTexas,campaign
+F000246,456845,Patrick Fallon,member,house,TX,R,1343258042704527362,RepPatFallon,office
+O000168,412302,Pete Olson,member,house,TX,R,12726012,PeteOlson,campaign
+O000168,412302,Pete Olson,member,house,TX,R,20053279,RepPeteOlson,office
+S000250,400367,Pete Sessions,member,house,TX,R,24735461,PeteSessions,office
+S000250,400367,Pete Sessions,member,house,TX,R,2756069574,SessionsTX17,campaign
+W000814,412574,Randy Weber,member,house,TX,R,373586796,WeberforTexas,campaign
+W000814,412574,Randy Weber,member,house,TX,R,1058051748,TXRandy14,office
+W000816,412578,Roger Williams,member,house,TX,R,18197328,RogerWilliamsTX,campaign
+W000816,412578,Roger Williams,member,house,TX,R,1077446982,RepRWilliams,office
+W000827,412823,Ron Wright,member,house,TX,R,1080854935535800320,RepRonWright,office
+W000827,412823,Ron Wright,member,house,TX,R,951930981409284096,ron4congress,campaign
+J000304,456847,Ronny Jackson,member,house,TX,R,1341903465610686464,RepRonnyJackson,office
+J000304,456847,Ronny Jackson,member,house,TX,R,1201953403099893760,RonnyJacksonTX,campaign
+J000174,400206,Sam Johnson,member,house,TX,R,249288197,SamsPressShop,office
+J000032,400199,Sheila Jackson Lee,member,house,TX,D,80612021,JacksonLeeTX18,office
+J000032,400199,Sheila Jackson Lee,member,house,TX,D,102803873,JacksonLee18,campaign
+J000032,400199,Sheila Jackson Lee,member,house,TX,D,4002888226,sjl4hrc,campaign
+G000587,412827,Sylvia Garcia,member,house,TX,D,40557819,LaCongresista,campaign
+G000587,412827,Sylvia Garcia,member,house,TX,D,1080587263132733442,RepSylviaGarcia,office
+P000592,400652,Ted Poe,member,house,TX,R,74198348,JudgeTedPoe,office
+N000026,456848,Troy Nehls,member,house,TX,R,3299995136,SheriffTNehls,campaign
+N000026,456848,Troy Nehls,member,house,TX,R,1347318288850825217,RepTroyNehls,office
+T000479,412821,Van Taylor,member,house,TX,R,21826591,VanTaylorTX,campaign
+T000479,412821,Van Taylor,member,house,TX,R,1075040139351597056,RepVanTaylor,office
+E000299,412825,Veronica Escobar,member,house,TX,D,38960144,vgescobar,campaign
+E000299,412825,Veronica Escobar,member,house,TX,D,1075517806551154689,RepEscobar,office
+G000581,412725,Vicente Gonzalez,member,house,TX,D,818536152588238849,RepGonzalez,office
+G000581,412725,Vicente Gonzalez,member,house,TX,D,4632984534,VoteVicente,campaign
+H001073,412654,Will Hurd,member,house,TX,R,74313566,WillHurd,campaign
+H001073,412654,Will Hurd,member,house,TX,R,2963445730,HurdOnTheHill,office
+M001209,412829,Ben McAdams,member,house,UT,D,48255275,BenMcAdams,campaign
+M001209,412829,Ben McAdams,member,house,UT,D,196362083,BenMcAdamsUT,office
+M001213,456851,Blake Moore,member,house,UT,R,551935844,ElectBlakeMoore,campaign
+M001213,456851,Blake Moore,member,house,UT,R,1337452596093587462,RepBlakeMoore,office
+S001192,412581,Chris Stewart,member,house,UT,R,395419988,StewartforUtah,campaign
+S001192,412581,Chris Stewart,member,house,UT,R,1072008757,RepChrisStewart,office
+O000086,456852,Clarence Owens,member,house,UT,R,779104195,BurgessOwens,campaign
+O000086,456852,Clarence Owens,member,house,UT,R,1344481217685692416,RepBurgessOwens,office
+C001076,412270,Jason Chaffetz,member,house,UT,R,17800215,jasoninthehouse,office
+C001114,412740,John Curtis,member,house,UT,R,26057209,CurtisUT,campaign
+C001114,412740,John Curtis,member,house,UT,R,931614483050414080,RepJohnCurtis,office
+L000584,412656,Mia Love,member,house,UT,R,343171266,MiaBLove,campaign
+L000584,412656,Mia Love,member,house,UT,R,2976598347,RepMiaLove,office
+B001250,400029,Rob Bishop,member,house,UT,R,148006729,RepRobBishop,office
+B001250,400029,Rob Bishop,member,house,UT,R,712783082336571392,RobBishopUT,campaign
+S001209,412833,Abigail Spanberger,member,house,VA,D,1078771401497161728,RepSpanberger,office
+S001209,412833,Abigail Spanberger,member,house,VA,D,882958562296819714,SpanbergerVA07,campaign
+C001105,412658,Barbara Comstock,member,house,VA,R,37481291,BarbaraComstock,campaign
+C001105,412658,Barbara Comstock,member,house,VA,R,2933760046,RepComstock,office
+C001118,412832,Ben Cline,member,house,VA,R,40264497,Cline4Virginia,campaign
+C001118,412832,Ben Cline,member,house,VA,R,1072158357237174272,RepBenCline,office
+G000289,400154,Bob Goodlatte,member,house,VA,R,37920978,RepGoodlatte,office
+G000289,400154,Bob Goodlatte,member,house,VA,R,1467758983,BobGoodlatte6,campaign
+S000185,400364,Bobby Scott,member,house,VA,D,161791703,BobbyScott,office
+S000185,400364,Bobby Scott,member,house,VA,D,319829219,BobbyScott4VA3,campaign
+B001290,412605,Dave Brat,member,house,VA,R,2279098645,DaveBratVA7th,campaign
+B001290,412605,Dave Brat,member,house,VA,R,2560169238,RepDaveBrat,office
+R000611,412831,Denver Riggleman,member,house,VA,R,1080504024695222273,RepRiggleman,office
+R000611,412831,Denver Riggleman,member,house,VA,R,818507671284416513,Denver4VA,campaign
+B001292,412657,Don Beyer,member,house,VA,D,2319503065,DonBeyerVA,campaign
+B001292,412657,Don Beyer,member,house,VA,D,2962868158,RepDonBeyer,office
+M001200,412728,Donald McEachin,member,house,VA,D,459051498,Donald_McEachin,campaign
+M001200,412728,Donald McEachin,member,house,VA,D,816181091673448448,RepMcEachin,office
+L000591,412830,Elaine Luria,member,house,VA,D,1080292515939565568,RepElaineLuria,office
+L000591,412830,Elaine Luria,member,house,VA,D,950111395378597888,ElaineLuriaVA,campaign
+C001078,412272,Gerry Connolly,member,house,VA,D,78445977,GerryConnolly,office
+C001078,412272,Gerry Connolly,member,house,VA,D,125706625,ElectConnolly,campaign
+W000825,412834,Jennifer Wexton,member,house,VA,D,2212905492,JenniferWexton,campaign
+W000825,412834,Jennifer Wexton,member,house,VA,D,1017819745880543238,RepWexton,office
+G000568,412485,Morgan Griffith,member,house,VA,R,130714799,MorganGriffith,campaign
+G000568,412485,Morgan Griffith,member,house,VA,R,234057152,RepMGriffith,office
+W000804,412255,Rob Wittman,member,house,VA,R,15356407,RobWittman,office
+W000804,412255,Rob Wittman,member,house,VA,R,46184745,ReElectWittman,campaign
+G000595,456853,Robert Good,member,house,VA,R,1345536897838436353,RepBobGood,office
+G000595,456853,Robert Good,member,house,VA,R,1191470062340845568,GoodForCongress,campaign
+T000477,412727,Scott Taylor,member,house,VA,R,42337890,Scotttaylorva,campaign
+T000477,412727,Scott Taylor,member,house,VA,R,837722935095930883,RepScottTaylor,office
+G000580,412729,Tom Garrett Jr.,member,house,VA,R,323293114,GarrettforVA,campaign
+G000580,412729,Tom Garrett Jr.,member,house,VA,R,818460870573441028,RepTomGarrett,office
+P000610,412659,Stacey Plaskett,member,house,VI,D,2724095695,StaceyPlaskett,office
+W000800,412239,Peter Welch,member,house,VT,D,499109830,WelchForVT,campaign
+W000800,412239,Peter Welch,member,house,VT,D,1410590874,PeterWelch,office
+S000510,400379,Adam Smith,member,house,WA,D,50789200,electadamsmith,campaign
+S000510,400379,Adam Smith,member,house,WA,D,58928690,RepAdamSmith,office
+M001159,400659,Cathy McMorris Rodgers,member,house,WA,R,17976923,cathymcmorris,office
+M001159,400659,Cathy McMorris Rodgers,member,house,WA,R,130733698,TeamCMR,campaign
+N000189,412660,Dan Newhouse,member,house,WA,R,2375967966,Newhouse4Rep,campaign
+N000189,412660,Dan Newhouse,member,house,WA,R,2930635215,RepNewhouse,office
+R000578,400660,Dave Reichert,member,house,WA,R,16102244,davereichert,office
+R000578,400660,Dave Reichert,member,house,WA,R,121534796,TeamReichert,campaign
+H001064,412584,Denny Heck,member,house,WA,D,64248024,DennyHeck,campaign
+H001064,412584,Denny Heck,member,house,WA,D,1068499286,RepDennyHeck,office
+K000381,412583,Derek Kilmer,member,house,WA,D,120518554,DerekKilmer,campaign
+K000381,412583,Derek Kilmer,member,house,WA,D,1058917562,RepDerekKilmer,office
+H001056,412486,Jaime Herrera Beutler,member,house,WA,R,97963837,JaimeForUSRep,campaign
+H001056,412486,Jaime Herrera Beutler,member,house,WA,R,242926427,HerreraBeutler,office
+S001216,412835,Kim Schrier,member,house,WA,D,1080462532815532032,RepKimSchrier,office
+S001216,412835,Kim Schrier,member,house,WA,D,862393019173003264,DrKimSchrier,campaign
+S001159,456854,Marilyn Strickland,member,house,WA,D,1343646545955213312,RepStricklandWA,office
+S001159,456854,Marilyn Strickland,member,house,WA,D,1206654366758785024,StricklandforWA,campaign
+J000298,412730,Pramila Jayapal,member,house,WA,D,193441812,PramilaJayapal,campaign
+J000298,412730,Pramila Jayapal,member,house,WA,D,815733290955112448,RepJayapal,office
+L000560,400232,Rick Larsen,member,house,WA,D,158520264,larsenrick,campaign
+L000560,400232,Rick Larsen,member,house,WA,D,404132211,RepRickLarsen,office
+D000617,412505,Suzan DelBene,member,house,WA,D,41225640,SuzanDelBene,campaign
+D000617,412505,Suzan DelBene,member,house,WA,D,995193054,RepDelBene,office
+S001213,412836,Bryan Steil,member,house,WI,R,1075205691621720064,RepBryanSteil,office
+S001213,412836,Bryan Steil,member,house,WI,R,986423555025002497,BryanSteil,campaign
+G000576,412661,Glenn Grothman,member,house,WI,R,2432952828,GrothmanforWI,campaign
+G000576,412661,Glenn Grothman,member,house,WI,R,2976606250,RepGrothman,office
+M001160,400661,Gwen Moore,member,house,WI,D,22669526,RepGwenMoore,office
+M001160,400661,Gwen Moore,member,house,WI,D,784965392,Gwen4Congress,campaign
+S000244,400365,Jim Sensenbrenner,member,house,WI,R,851621377,JimPressOffice,office
+P000607,412585,Mark Pocan,member,house,WI,D,309070309,MarkPocan,campaign
+P000607,412585,Mark Pocan,member,house,WI,D,1206227149,repmarkpocan,office
+G000579,412731,Mike Gallagher,member,house,WI,R,1558285818,MikeforWI,campaign
+G000579,412731,Mike Gallagher,member,house,WI,R,815966620300480514,RepGallagher,office
+R000570,400351,Paul Ryan,member,house,WI,R,18916432,SpeakerRyan,office
+R000570,400351,Paul Ryan,member,house,WI,R,733751245,PRyan,office
+K000188,400218,Ron Kind,member,house,WI,D,112740986,RepRonKind,office
+K000188,400218,Ron Kind,member,house,WI,D,156045092,KindforCongress,campaign
+F000471,456855,Scott Fitzgerald,member,house,WI,R,1004891731,RepFitzgerald,office
+F000471,456855,Scott Fitzgerald,member,house,WI,R,1169399788539928576,FitzgeraldForWI,campaign
+D000614,412488,Sean Duffy,member,house,WI,R,18229117,Duffy4Wisconsin,campaign
+D000614,412488,Sean Duffy,member,house,WI,R,234022257,RepSeanDuffy,office
+T000165,456791,Thomas Tiffany,member,house,WI,R,3389296557,TomTiffanyWI,campaign
+T000165,456791,Thomas Tiffany,member,house,WI,R,1267841066335682562,RepTiffany,office
+M001195,412662,Alex Mooney,member,house,WV,R,1491350114,MooneyforWV,campaign
+M001195,412662,Alex Mooney,member,house,WV,R,2964526557,RepAlexMooney,office
+M001205,412837,Carol Miller,member,house,WV,R,841994444,CarolMillerWV,campaign
+M001205,412837,Carol Miller,member,house,WV,R,1081318716573470720,RepCarolMiller,office
+M001180,412487,David McKinley,member,house,WV,R,101843722,mckinley4cong,campaign
+M001180,412487,David McKinley,member,house,WV,R,240427862,RepMcKinley,office
+M001180,412487,David McKinley,member,house,WV,R,2493604807,McKinleyforWV,campaign
+J000297,412663,Evan Jenkins,member,house,WV,R,1635375612,EvanJenkinsWV,campaign
+J000297,412663,Evan Jenkins,member,house,WV,R,2953713339,RepEvanJenkins,office
+C001109,412732,Liz Cheney,member,house,WY,R,98471035,Liz_Cheney,campaign
+C001109,412732,Liz Cheney,member,house,WY,R,816719802328715264,RepLizCheney,office
+,,House Democrats,party,house,,D,14676022,dccc,campaign
+,,House Democrats,party,house,,D,43963249,HouseDemocrats,office
+,,House Democrats,party,house,,D,2557507771,DemCloakroom,office
+,,House Democrats,party,house,,D,3027286779,HouseDPCC,office
+,,House Republicans,party,house,,R,5496932,NRCC,campaign
+,,House Republicans,party,house,,R,10840862,GOPpolicy,office
+,,House Republicans,party,house,,R,15207668,HouseGOP,office
+,,House Republicans,party,house,,R,1137600571,RepCloakroom,office
+,,House Republicans,party,house,,R,1138688364,GOPEspanol,office
+,,HBCU Caucus,caucus,joint,,N/A,920382300638072833,HBCUCaucus,office
+,,Joint Committee on Taxation,committee,joint,,,2864316239,jctgov,office
+,,Joint Economic Committee,committee,joint,,,109280446,JECRepublicans,office
+,,Joint Economic Committee,committee,joint,,,116505994,JECDems,office
+,,Senate Western Caucus,caucus,senate,,R,432854654,SenWestCaucus,office
+,,"Senate Committee on Agriculture, Nutrition, and Forestry",committee,senate,,,233696188,SenateAgDems,office
+,,"Senate Committee on Agriculture, Nutrition, and Forestry",committee,senate,,,3006258669,SenateAgGOP,office
+,,Senate Committee on Appropriations,committee,senate,,,352534407,SenateApprops,office
+,,Senate Committee on Armed Services,committee,senate,,,275572403,SASCGOP,office
+,,Senate Committee on Armed Services,committee,senate,,,2863228577,SASCDems,office
+,,"Senate Committee on Banking, Housing, and Urban Affairs",committee,senate,,,104324860,SenateBanking,office
+,,"Senate Committee on Banking, Housing, and Urban Affairs",committee,senate,,,1242040290,BankingGOP,office
+,,"Senate Committee on Commerce, Science, and Transportation",committee,senate,,,386092483,SenateCommerce,office
+,,"Senate Committee on Commerce, Science, and Transportation",committee,senate,,,1097141276552630272,commercedems,office
+,,Senate Committee on Energy and Natural Resources,committee,senate,,,82657929,EnergyGOP,office
+,,Senate Committee on Energy and Natural Resources,committee,senate,,,277124730,EnergyDems,office
+,,Senate Committee on Environment and Public Works,committee,senate,,,245891006,EPWCmte,office
+,,Senate Committee on Environment and Public Works,committee,senate,,,1055515873,EPWGOP,office
+,,Senate Committee on Finance,committee,senate,,,628709039,SenateFinance,office
+,,Senate Committee on Finance,committee,senate,,,701821488,SenFinance,office
+,,"Senate Committee on Health, Education, Labor, and Pensions",committee,senate,,,292972175,GOPHELP,office
+,,"Senate Committee on Health, Education, Labor, and Pensions",committee,senate,,,1262362578,HELPCmteDems,office
+,,Senate Committee on Indian Affairs,committee,senate,,,329761746,IndianCommittee,office
+,,Senate Committee on Small Business and Entrepreneurship,committee,senate,,,2654291262,SenateSmallBiz,office
+,,Senate Committee on Small Business and Entrepreneurship,committee,senate,,,2932401927,SmallBizCmteGOP,office
+,,Senate Committee on Veterans' Affairs,committee,senate,,,1009054656,SVACGOP,office
+,,Senate Committee on the Budget,committee,senate,,,172470598,SenateBudget,office
+,,Senate Committee on the Budget,committee,senate,,,2992440550,BudgetGOP,office
+,,Senate Committee on the Judiciary,committee,senate,,,704320143824953344,SenJudiciaryGOP,office
+,,Senate Committee on the Judiciary,committee,senate,,,818513652814843906,JudiciaryDems,office
+,,Senate Special Committee on Aging,committee,senate,,,2359937696,SenateAgingGOP,office
+,,Senate Special Committee on Aging,committee,senate,,,824712291669118980,SenateAging,office
+S001198,412665,Dan Sullivan,member,senate,AK,R,1869975300,DanSullivan_AK,campaign
+S001198,412665,Dan Sullivan,member,senate,AK,R,2891210047,SenDanSullivan,office
+M001153,300075,Lisa Murkowski,member,senate,AK,R,18061669,lisamurkowski,office
+M001153,300075,Lisa Murkowski,member,senate,AK,R,151247615,LisaForSenate,campaign
+J000300,412741,Doug Jones,member,senate,AL,D,239548513,DougJones,campaign
+J000300,412741,Doug Jones,member,senate,AL,D,941080085121175552,SenDougJones,office
+J000300,412741,Doug Jones,member,senate,AL,D,1085336531567628288,DougJonesHQ,campaign
+S001202,412734,Luther Strange,member,senate,AL,R,15141113,lutherstrange,campaign
+S001202,412734,Luther Strange,member,senate,AL,R,829794295355940866,SenatorStrange,office
+S000320,300089,Richard Shelby,member,senate,AL,R,21111098,SenShelby,office
+S000320,300089,Richard Shelby,member,senate,AL,R,4011378557,ShelbyForSenate,campaign
+T000278,456796,Tommy Tuberville,member,senate,AL,R,110798061,TTuberville,campaign
+T000278,456796,Tommy Tuberville,member,senate,AL,R,1345739193721487362,SenTuberville,office
+B001236,400040,John Boozman,member,senate,AR,R,5558312,JohnBoozman,office
+B001236,400040,John Boozman,member,senate,AR,R,111671288,Boozman4AR,campaign
+C001095,412508,Tom Cotton,member,senate,AR,R,343041182,TomCottonAR,campaign
+C001095,412508,Tom Cotton,member,senate,AR,R,968650362,SenTomCotton,office
+F000444,400134,Jeff Flake,member,senate,AZ,R,16056306,JeffFlake,office
+F000444,400134,Jeff Flake,member,senate,AZ,R,254603726,TeamFlake,campaign
+F000444,400134,Jeff Flake,member,senate,AZ,R,259459455,FlakeforSenate,campaign
+M000303,300071,John McCain,member,senate,AZ,R,4107251,TeamMcCain,campaign
+M000303,300071,John McCain,member,senate,AZ,R,19394188,SenJohnMcCain,office
+S001191,412509,Kyrsten Sinema,member,senate,AZ,I,20747881,kyrstensinema,campaign
+S001191,412509,Kyrsten Sinema,member,senate,AZ,I,1080844782,SenatorSinema,office
+K000377,456794,Mark Kelly,member,senate,AZ,D,65707359,CaptMarkKelly,campaign
+K000377,456794,Mark Kelly,member,senate,AZ,D,1324926274888888320,SenMarkKelly,office
+M001197,412611,Martha McSally,member,senate,AZ,R,482450423,MarthaMcSallyAZ,campaign
+M001197,412611,Martha McSally,member,senate,AZ,R,2964949642,MarthaMcSally,office
+M001197,412611,Martha McSally,member,senate,AZ,R,968590415740813314,TeamMcSally,campaign
+P000145,456856,Alex Padilla,member,senate,CA,D,82489457,AlexPadilla4CA,campaign
+P000145,456856,Alex Padilla,member,senate,CA,D,1351236267707654145,SenAlexPadilla,office
+F000062,300043,Dianne Feinstein,member,senate,CA,D,378631423,DianneFeinstein,campaign
+F000062,300043,Dianne Feinstein,member,senate,CA,D,476256944,SenFeinstein,office
+H001075,412678,Kamala Harris,member,senate,CA,D,30354991,KamalaHarris,campaign
+H001075,412678,Kamala Harris,member,senate,CA,D,803694179079458816,VP,office
+G000562,412406,Cory Gardner,member,senate,CO,R,20879626,CoryGardner,campaign
+G000562,412406,Cory Gardner,member,senate,CO,R,235217558,SenCoryGardner,office
+H000273,456797,John W. Hickenlooper,member,senate,CO,D,117839957,Hickenlooper,campaign
+H000273,456797,John W. Hickenlooper,member,senate,CO,D,1318728336923787264,SenatorHick,office
+B001267,412330,Michael Bennet,member,senate,CO,D,45645232,MichaelBennet,campaign
+B001267,412330,Michael Bennet,member,senate,CO,D,224285242,SenatorBennet,office
+M001169,412194,Chris Murphy,member,senate,CT,D,150078976,ChrisMurphyCT,campaign
+M001169,412194,Chris Murphy,member,senate,CT,D,2853793517,SenMurphyOffice,office
+B001277,412490,Richard Blumenthal,member,senate,CT,D,102477372,DickBlumenthal,campaign
+B001277,412490,Richard Blumenthal,member,senate,CT,D,278124059,SenBlumenthal,office
+C001088,412390,Chris Coons,member,senate,DE,D,15324851,ChrisCoons,campaign
+C001088,412390,Chris Coons,member,senate,DE,D,435500714,SenCoonsOffice,office
+C001088,412390,Chris Coons,member,senate,DE,D,823302838524739584,ChrisCoonsforDE,campaign
+C000174,300019,Tom Carper,member,senate,DE,D,249787913,SenatorCarper,office
+C000174,300019,Tom Carper,member,senate,DE,D,381577682,TomCarperforDE,campaign
+N000032,300078,Bill Nelson,member,senate,FL,D,20597460,SenBillNelson,office
+N000032,300078,Bill Nelson,member,senate,FL,D,555355209,NelsonForSenate,campaign
+R000595,412491,Marco Rubio,member,senate,FL,R,15745368,marcorubio,campaign
+R000595,412491,Marco Rubio,member,senate,FL,R,229966028,SenRubioPress,office
+S001217,412838,Rick Scott,member,senate,FL,R,131546062,SenRickScott,office
+S001217,412838,Rick Scott,member,senate,FL,R,306389855,ScottforFlorida,campaign
+P000612,412666,David Perdue,member,senate,GA,R,1397501864,Perduesenate,campaign
+P000612,412666,David Perdue,member,senate,GA,R,2863210809,sendavidperdue,office
+P000612,412666,David Perdue,member,senate,GA,R,1120724841286504448,TeamPerdue,campaign
+I000055,400194,Johnny Isakson,member,senate,GA,R,78403308,SenatorIsakson,office
+I000055,400194,Johnny Isakson,member,senate,GA,R,253252536,JohnnyIsakson,campaign
+O000174,456857,Jon Ossoff,member,senate,GA,D,521747968,ossoff,campaign
+O000174,456857,Jon Ossoff,member,senate,GA,D,850138362270949380,TeamOssoff,campaign
+O000174,456857,Jon Ossoff,member,senate,GA,D,1356714265894408196,SenOssoff,office
+L000594,456790,Kelly Loeffler,member,senate,GA,R,29495695,kloeffler,campaign
+L000594,456790,Kelly Loeffler,member,senate,GA,R,1200451909406121984,SenatorLoeffler,office
+W000790,456858,Raphael G. Warnock,member,senate,GA,D,1221242033530195970,ReverendWarnock,campaign
+W000790,456858,Raphael G. Warnock,member,senate,GA,D,1352287997853622273,SenatorWarnock,office
+S001194,412507,Brian Schatz,member,senate,HI,D,47747074,brianschatz,campaign
+S001194,412507,Brian Schatz,member,senate,HI,D,1262099252,SenBrianSchatz,office
+S001194,412507,Brian Schatz,member,senate,HI,D,1284467173,SchatzforHawaii,campaign
+H001042,412200,Mazie Hirono,member,senate,HI,D,92186819,maziehirono,office
+H001042,412200,Mazie Hirono,member,senate,HI,D,169198625,mazieforhawaii,campaign
+G000386,300048,Chuck Grassley,member,senate,IA,R,10615232,ChuckGrassley,office
+G000386,300048,Chuck Grassley,member,senate,IA,R,118740781,GrassleyWorks,campaign
+G000386,300048,Chuck Grassley,member,senate,IA,R,294126378,GrassleyPress,office
+E000295,412667,Joni Ernst,member,senate,IA,R,1383059977,joniernst,campaign
+E000295,412667,Joni Ernst,member,senate,IA,R,1952510636,TeamJoni,campaign
+E000295,412667,Joni Ernst,member,senate,IA,R,2856787757,SenJoniErnst,office
+R000584,412322,Jim Risch,member,senate,ID,R,1095504170,JimRisch,campaign
+R000584,412322,Jim Risch,member,senate,ID,R,1096059529,SenatorRisch,office
+R000584,412322,Jim Risch,member,senate,ID,R,1148757025012277249,Risch4Idaho,campaign
+C000880,300030,Mike Crapo,member,senate,ID,R,413160266,crapoforsenate,campaign
+C000880,300030,Mike Crapo,member,senate,ID,R,600463589,MikeCrapo,office
+D000563,300038,Dick Durbin,member,senate,IL,D,247334603,SenatorDurbin,office
+D000563,300038,Dick Durbin,member,senate,IL,D,308794407,DickDurbin,campaign
+D000622,412533,Tammy Duckworth,member,senate,IL,D,18468374,TammyDuckworth_,campaign
+D000622,412533,Tammy Duckworth,member,senate,IL,D,328679423,TammyDuckworth,campaign
+D000622,412533,Tammy Duckworth,member,senate,IL,D,1058520120,SenDuckworth,office
+D000607,412205,Joe Donnelly,member,senate,IN,D,216503958,SenDonnelly,office
+D000607,412205,Joe Donnelly,member,senate,IN,D,259079896,JoeforIndiana,campaign
+B001310,412839,Mike Braun,member,senate,IN,R,1861019372,braun4indiana,campaign
+B001310,412839,Mike Braun,member,senate,IN,R,1080870981877534720,SenatorBraun,office
+Y000064,412428,Todd Young,member,senate,IN,R,59969802,ToddYoungIN,campaign
+Y000064,412428,Todd Young,member,senate,IN,R,234128524,SenToddYoung,office
+M000934,400284,Jerry Moran,member,senate,KS,R,18632666,JerryMoran,office
+M000934,400284,Jerry Moran,member,senate,KS,R,18632809,moranforkansas,campaign
+R000307,300083,Pat Roberts,member,senate,KS,R,75364211,SenPatRoberts,office
+R000307,300083,Pat Roberts,member,senate,KS,R,586730005,PatRoberts,campaign
+M001198,412704,Roger Marshall,member,senate,KS,R,1240107944,RogerMarshallMD,campaign
+M001198,412704,Roger Marshall,member,senate,KS,R,752364246218862592,RepMarshall,office
+M001198,412704,Roger Marshall,member,senate,KS,R,1336344005588738052,SenatorMarshall,office
+M000355,300072,Mitch McConnell,member,senate,KY,R,19029580,SRCC,office
+M000355,300072,Mitch McConnell,member,senate,KY,R,339822881,McConnellPress,office
+M000355,300072,Mitch McConnell,member,senate,KY,R,365530059,Team_Mitch,campaign
+M000355,300072,Mitch McConnell,member,senate,KY,R,1249982359,LeaderMcConnell,office
+P000603,412492,Rand Paul,member,senate,KY,R,39834947,DrRandPaul,campaign
+P000603,412492,Rand Paul,member,senate,KY,R,216881337,RandPaul,office
+P000603,412492,Rand Paul,member,senate,KY,R,1298624375692894210,SenRandPaul,office
+C001075,412269,Bill Cassidy,member,senate,LA,R,55677432,BillCassidy,campaign
+C001075,412269,Bill Cassidy,member,senate,LA,R,1017500185356853248,SenBillCassidy,office
+K000393,412679,John Kennedy,member,senate,LA,R,26594419,JohnKennedyLA,campaign
+K000393,412679,John Kennedy,member,senate,LA,R,816683274076614656,SenJohnKennedy,office
+M000133,400253,Ed Markey,member,senate,MA,D,21406834,SenMarkey,office
+M000133,400253,Ed Markey,member,senate,MA,D,1129029661,EdMarkey,campaign
+W000817,412542,Elizabeth Warren,member,senate,MA,D,357606935,ewarren,campaign
+W000817,412542,Elizabeth Warren,member,senate,MA,D,970207298,SenWarren,office
+C000141,400064,Ben Cardin,member,senate,MD,D,109071031,SenatorCardin,office
+C000141,400064,Ben Cardin,member,senate,MD,D,278094476,BenCardinforMD,campaign
+V000128,400415,Chris Van Hollen,member,senate,MD,D,18137749,ChrisVanHollen,office
+V000128,400415,Chris Van Hollen,member,senate,MD,D,3067974778,VanHollenForMD,campaign
+K000383,412545,Angus King,member,senate,ME,I,516114909,AngusforMaine,campaign
+K000383,412545,Angus King,member,senate,ME,I,1068481578,SenAngusKing,office
+K000383,412545,Angus King,member,senate,ME,I,1068540380,AngusKing2018,campaign
+C001035,300025,Susan Collins,member,senate,ME,R,13529632,SenSusanCollins,campaign
+C001035,300025,Susan Collins,member,senate,ME,R,19726613,SenatorCollins,office
+S000770,300093,Debbie Stabenow,member,senate,MI,D,20113797,stabenow,campaign
+S000770,300093,Debbie Stabenow,member,senate,MI,D,76456274,SenStabenow,office
+P000595,412305,Gary Peters,member,senate,MI,D,145292853,GaryPeters,campaign
+P000595,412305,Gary Peters,member,senate,MI,D,236511574,SenGaryPeters,office
+P000595,412305,Gary Peters,member,senate,MI,D,1288203526527684609,TeamPetersHQ,campaign
+F000457,412378,Al Franken,member,senate,MN,D,7334402,alfranken,campaign
+F000457,412378,Al Franken,member,senate,MN,D,171968009,SenFranken,office
+K000367,412242,Amy Klobuchar,member,senate,MN,D,22044727,SenAmyKlobuchar,office
+K000367,412242,Amy Klobuchar,member,senate,MN,D,33537967,amyklobuchar,campaign
+S001203,412742,Tina Smith,member,senate,MN,D,47724293,TinaSmithMN,campaign
+S001203,412742,Tina Smith,member,senate,MN,D,941000686275387392,SenTinaSmith,office
+M001170,412243,Claire McCaskill,member,senate,MO,D,16160352,clairecmc,campaign
+M001170,412243,Claire McCaskill,member,senate,MO,D,57065141,McCaskillOffice,office
+M001170,412243,Claire McCaskill,member,senate,MO,D,143103639,McCaskill4MO,campaign
+H001089,412840,Josh Hawley,member,senate,MO,R,2352629311,HawleyMO,campaign
+H001089,412840,Josh Hawley,member,senate,MO,R,1080960924687704064,SenHawleyPress,office
+H001089,412840,Josh Hawley,member,senate,MO,R,978689650209558530,TeamHawley,campaign
+B000575,400034,Roy Blunt,member,senate,MO,R,21269970,RoyBlunt,office
+B000575,400034,Roy Blunt,member,senate,MO,R,120943265,BluntBrigade,campaign
+B000575,400034,Roy Blunt,member,senate,MO,R,238177562,RoyBluntPress,office
+B000575,400034,Roy Blunt,member,senate,MO,R,389554914,RoyBluntMO,campaign
+H001079,412743,Cindy Hyde-Smith,member,senate,MS,R,262192574,cindyhydesmith,campaign
+H001079,412743,Cindy Hyde-Smith,member,senate,MS,R,983348251972816896,SenHydeSmith,office
+H001079,412743,Cindy Hyde-Smith,member,senate,MS,R,1006217719002357767,TeamHydeSmith,campaign
+W000437,400432,Roger Wicker,member,senate,MS,R,11650762,RogerWicker,campaign
+W000437,400432,Roger Wicker,member,senate,MS,R,264219447,SenatorWicker,office
+C000567,300023,Thad Cochran,member,senate,MS,R,555474658,SenThadCochran,office
+T000464,412244,Jon Tester,member,senate,MT,D,16473577,jontester,campaign
+T000464,412244,Jon Tester,member,senate,MT,D,515822213,SenatorTester,office
+D000618,412549,Steve Daines,member,senate,MT,R,11651202,SteveDaines,office
+D000618,412549,Steve Daines,member,senate,MT,R,214767677,DainesforMT,campaign
+B001135,400054,Richard Burr,member,senate,NC,R,21157904,SenatorBurr,office
+B001135,400054,Richard Burr,member,senate,NC,R,213339899,BurrForSenate,campaign
+T000476,412668,Thom Tillis,member,senate,NC,R,22195441,ThomTillis,campaign
+T000476,412668,Thom Tillis,member,senate,NC,R,2964174789,SenThomTillis,office
+T000476,412668,Thom Tillis,member,senate,NC,R,1212758759899979776,TeamTillis,campaign
+T000476,412668,Thom Tillis,member,senate,NC,R,1291032072258310150,VetsForTillis,campaign
+H001069,412554,Heidi Heitkamp,member,senate,ND,D,460376288,HeidiHeitkamp,campaign
+H001069,412554,Heidi Heitkamp,member,senate,ND,D,1061029050,SenatorHeitkamp,office
+H001061,412494,John Hoeven,member,senate,ND,R,106733567,hoeven4senate,campaign
+H001061,412494,John Hoeven,member,senate,ND,R,382791093,SenJohnHoeven,office
+C001096,412555,Kevin Cramer,member,senate,ND,R,28267055,kevincramer,campaign
+C001096,412555,Kevin Cramer,member,senate,ND,R,1048784496,SenKevinCramer,office
+S001197,412671,Ben Sasse,member,senate,NE,R,1480852568,BenSasse,campaign
+S001197,412671,Ben Sasse,member,senate,NE,R,2962923040,SenSasse,office
+S001197,412671,Ben Sasse,member,senate,NE,R,3656387175,TeamSasse,campaign
+F000463,412556,Deb Fischer,member,senate,NE,R,323490669,DebforNebraska,campaign
+F000463,412556,Deb Fischer,member,senate,NE,R,361509785,DebSFischer,campaign
+F000463,412556,Deb Fischer,member,senate,NE,R,1071402577,SenatorFischer,office
+S001181,412323,Jeanne Shaheen,member,senate,NH,D,14125897,JeanneShaheen,campaign
+S001181,412323,Jeanne Shaheen,member,senate,NH,D,109287731,SenatorShaheen,office
+H001076,412680,Maggie Hassan,member,senate,NH,D,361569788,Maggie_Hassan,campaign
+H001076,412680,Maggie Hassan,member,senate,NH,D,946549322,SenatorHassan,office
+M000639,400272,Bob Menendez,member,senate,NJ,D,18695134,SenatorMenendez,office
+M000639,400272,Bob Menendez,member,senate,NJ,D,407039290,BobMenendezNJ,campaign
+B001288,412598,Cory Booker,member,senate,NJ,D,15808765,corybooker,campaign
+B001288,412598,Cory Booker,member,senate,NJ,D,1603426344,Booker4Senate,campaign
+B001288,412598,Cory Booker,member,senate,NJ,D,2167097881,SenBooker,office
+L000570,412293,Ben Ray Lujan,member,senate,NM,D,19318314,SenatorLujan,office
+L000570,412293,Ben Ray Lujan,member,senate,NM,D,91125308,benraylujan,campaign
+H001046,412281,Martin Heinrich,member,senate,NM,D,183062944,TeamHeinrich,campaign
+H001046,412281,Martin Heinrich,member,senate,NM,D,1099199839,MartinHeinrich,office
+U000039,400413,Tom Udall,member,senate,NM,D,14140370,tomudall,campaign
+U000039,400413,Tom Udall,member,senate,NM,D,60828944,SenatorTomUdall,office
+U000039,400413,Tom Udall,member,senate,NM,D,325231436,TomUdallPress,campaign
+C001113,412681,Catherine Cortez Masto,member,senate,NV,D,3145735852,CortezMasto,campaign
+C001113,412681,Catherine Cortez Masto,member,senate,NV,D,811313565760163844,SenCortezMasto,office
+H001041,412218,Dean Heller,member,senate,NV,R,41363507,DeanHeller,campaign
+H001041,412218,Dean Heller,member,senate,NV,R,266133081,SenDeanHeller,office
+R000608,412715,Jacky Rosen,member,senate,NV,D,818554054309715969,SenJackyRosen,office
+R000608,412715,Jacky Rosen,member,senate,NV,D,4749863113,RosenforNevada,campaign
+S000148,300087,Chuck Schumer,member,senate,NY,D,17494010,SenSchumer,office
+S000148,300087,Chuck Schumer,member,senate,NY,D,1872999342,chuckschumer,campaign
+G000555,412223,Kirsten Gillibrand,member,senate,NY,D,72198806,SenGillibrand,campaign
+G000555,412223,Kirsten Gillibrand,member,senate,NY,D,899978622416695297,gillibrandny,office
+P000449,400325,Rob Portman,member,senate,OH,R,18915145,senrobportman,office
+P000449,400325,Rob Portman,member,senate,OH,R,240790556,PortmanPress,office
+P000449,400325,Rob Portman,member,senate,OH,R,2612307559,robportman,campaign
+B000944,400050,Sherrod Brown,member,senate,OH,D,24768753,SherrodBrown,campaign
+B000944,400050,Sherrod Brown,member,senate,OH,D,43910797,SenSherrodBrown,office
+L000575,412464,James Lankford,member,senate,OK,R,27044466,jameslankford,campaign
+L000575,412464,James Lankford,member,senate,OK,R,225921757,SenatorLankford,office
+I000024,300055,Jim Inhofe,member,senate,OK,R,7270292,JimInhofe,office
+I000024,300055,Jim Inhofe,member,senate,OK,R,20546536,InhofePress,office
+I000024,300055,Jim Inhofe,member,senate,OK,R,1191831959363829760,inhofeforsenate,campaign
+M001176,412325,Jeff Merkley,member,senate,OR,D,29201047,SenJeffMerkley,office
+M001176,412325,Jeff Merkley,member,senate,OR,D,223166587,JeffMerkley,campaign
+W000779,300100,Ron Wyden,member,senate,OR,D,122124607,WydenForOregon,campaign
+W000779,300100,Ron Wyden,member,senate,OR,D,250188760,RonWyden,office
+W000779,300100,Ron Wyden,member,senate,OR,D,292495654,WydenPress,office
+C001070,412246,Bob Casey Jr.,member,senate,PA,D,94154021,Bob_Casey,campaign
+C001070,412246,Bob Casey Jr.,member,senate,PA,D,171598736,SenBobCasey,office
+T000461,400408,Pat Toomey,member,senate,PA,R,26062385,PatToomey,campaign
+T000461,400408,Pat Toomey,member,senate,PA,R,221162525,SenToomey,office
+R000122,300081,Jack Reed,member,senate,RI,D,486694111,SenJackReed,office
+R000122,300081,Jack Reed,member,senate,RI,D,1264928341737553921,jackreed2020,campaign
+W000802,412247,Sheldon Whitehouse,member,senate,RI,D,242555999,SenWhitehouse,office
+W000802,412247,Sheldon Whitehouse,member,senate,RI,D,770121222,SheldonforRI,campaign
+G000359,300047,Lindsey Graham,member,senate,SC,R,14845376,GrahamBlog,office
+G000359,300047,Lindsey Graham,member,senate,SC,R,432895323,LindseyGrahamSC,campaign
+S001184,412471,Tim Scott,member,senate,SC,R,81191343,votetimscott,campaign
+S001184,412471,Tim Scott,member,senate,SC,R,217543151,SenatorTimScott,office
+S001184,412471,Tim Scott,member,senate,SC,R,1247256526835912709,TimScottSC,campaign
+T000250,400546,John Thune,member,senate,SD,R,26533227,johnthune,campaign
+T000250,400546,John Thune,member,senate,SD,R,296361085,SenJohnThune,office
+R000605,412669,Mike Rounds,member,senate,SD,R,978029858,RoundsforSenate,campaign
+R000605,412669,Mike Rounds,member,senate,SD,R,2955485182,SenatorRounds,office
+H000601,456798,Bill Hagerty,member,senate,TN,R,1152598802873880576,BillHagertyTN,campaign
+H000601,456798,Bill Hagerty,member,senate,TN,R,1346873610875654147,SenatorHagerty,office
+C001071,412248,Bob Corker,member,senate,TN,R,73303753,SenBobCorker,office
+C001071,412248,Bob Corker,member,senate,TN,R,283130017,BobCorker,campaign
+A000360,300002,Lamar Alexander,member,senate,TN,R,21669223,LamarAlexander,campaign
+A000360,300002,Lamar Alexander,member,senate,TN,R,76649729,SenAlexander,office
+B001243,400032,Marsha Blackburn,member,senate,TN,R,63150856,VoteMarsha,campaign
+B001243,400032,Marsha Blackburn,member,senate,TN,R,278145569,MarshaBlackburn,office
+C001056,300027,John Cornyn,member,senate,TX,R,13218102,JohnCornyn,office
+C001056,300027,John Cornyn,member,senate,TX,R,1648117711,TeamCornyn,campaign
+C001098,412573,Ted Cruz,member,senate,TX,R,23022687,tedcruz,campaign
+C001098,412573,Ted Cruz,member,senate,TX,R,1074480192,SenTedCruz,office
+C001098,412573,Ted Cruz,member,senate,TX,R,1379584350,TeamTedCruz,campaign
+L000577,412495,Mike Lee,member,senate,UT,R,88784440,SenMikeLee,office
+L000577,412495,Mike Lee,member,senate,UT,R,2164909022,MikeLeeforUtah,campaign
+R000615,412841,Mitt Romney,member,senate,UT,R,50055701,MittRomney,campaign
+R000615,412841,Mitt Romney,member,senate,UT,R,1078693601356509184,SenatorRomney,office
+R000615,412841,Mitt Romney,member,senate,UT,R,956676183873081344,Romney4Utah,campaign
+H000338,300052,Orrin Hatch,member,senate,UT,R,18170310,OrrinHatch,campaign
+H000338,300052,Orrin Hatch,member,senate,UT,R,262756641,senorrinhatch,office
+W000805,412321,Mark Warner,member,senate,VA,D,7429102,MarkWarner,office
+W000805,412321,Mark Warner,member,senate,VA,D,409719505,MarkWarnerVA,campaign
+K000384,412582,Tim Kaine,member,senate,VA,D,172858784,timkaine,office
+K000384,412582,Tim Kaine,member,senate,VA,D,1267940407,SenKaineOffice,office
+K000384,412582,Tim Kaine,member,senate,VA,D,987013218441801728,TeamKaine,campaign
+S000033,400357,Bernie Sanders,member,senate,VT,I,29442313,SenSanders,office
+S000033,400357,Bernie Sanders,member,senate,VT,I,216776631,BernieSanders,campaign
+L000174,300065,Patrick Leahy,member,senate,VT,D,242836537,SenatorLeahy,office
+L000174,300065,Patrick Leahy,member,senate,VT,D,4917423588,PatrickLeahy,campaign
+C000127,300018,Maria Cantwell,member,senate,WA,D,35567751,MariaCantwell,campaign
+C000127,300018,Maria Cantwell,member,senate,WA,D,117501995,SenatorCantwell,office
+M001111,300076,Patty Murray,member,senate,WA,D,158470209,MurrayCampaign,campaign
+M001111,300076,Patty Murray,member,senate,WA,D,293131808,PattyMurray,office
+J000293,412496,Ron Johnson,member,senate,WI,R,142332083,RonJohnsonWI,campaign
+J000293,412496,Ron Johnson,member,senate,WI,R,233737858,SenRonJohnson,office
+B001230,400013,Tammy Baldwin,member,senate,WI,D,87510313,tammybaldwin,campaign
+B001230,400013,Tammy Baldwin,member,senate,WI,D,1074518754,SenatorBaldwin,office
+M001183,412391,Joe Manchin,member,senate,WV,D,113355380,JoeManchinWV,campaign
+M001183,412391,Joe Manchin,member,senate,WV,D,234374703,Sen_JoeManchin,office
+C001047,400061,Shelley Moore Capito,member,senate,WV,R,158890005,CapitoforWV,campaign
+C001047,400061,Shelley Moore Capito,member,senate,WV,R,193794406,SenCapito,office
+L000571,412294,Cynthia M. Lummis,member,senate,WY,R,22831059,SenLummis,office
+L000571,412294,Cynthia M. Lummis,member,senate,WY,R,1136711154435207168,CynthiaMLummis,campaign
+B001261,412251,John Barrasso,member,senate,WY,R,202206694,SenJohnBarrasso,office
+B001261,412251,John Barrasso,member,senate,WY,R,499268312,barrassoforwyo,campaign
+E000285,300041,Mike Enzi,member,senate,WY,R,291756142,SenatorEnzi,office
+E000285,300041,Mike Enzi,member,senate,WY,R,1848942470,EnziforWyo,campaign
+,,Senate Democrats,party,senate,,D,14466538,dscc,campaign
+,,Senate Democrats,party,senate,,D,73238146,SenateDems,office
+,,Senate Democrats,party,senate,,D,729177876,DSenFloor,office
+,,Senate Democrats,party,senate,,D,1148973240355827713,SenDemsClimate,office
+,,Senate Republicans,party,senate,,R,5693842,NRSC,campaign
+,,Senate Republicans,party,senate,,R,14344823,SenateGOP,office
+,,Senate Republicans,party,senate,,R,114896223,SenateRPC,office
+,,Senate Republicans,party,senate,,R,476209692,senategopfloor,office

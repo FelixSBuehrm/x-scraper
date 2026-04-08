@@ -1,0 +1,14 @@
+# A small starter set of U.S. Congress handles to try the scraper end to end.
+# Replace these with the full 119th-Congress handle list when you are ready.
+# See README.md in this folder for the awk one-liner that does the conversion.
+
+SpeakerJohnson
+SenSchumer
+RepAOC
+SenWarren
+SenSanders
+RepMTG
+SenTedCruz
+RepRaskin
+SenJohnFetterman
+RepNancyMace

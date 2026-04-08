@@ -1,0 +1,8 @@
+{
+  "auth_token": "replace_with_the_auth_token_cookie_value",
+  "ct0": "replace_with_the_ct0_cookie_value",
+  "twid": "u%3D0000000000000000000",
+  "guest_id": "v1%3A000000000000000000",
+  "kdt": "replace_with_the_kdt_cookie_value",
+  "personalization_id": "v1_replace_me"
+}

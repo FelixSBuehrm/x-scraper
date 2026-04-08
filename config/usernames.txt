@@ -1,0 +1,8 @@
+# X / Twitter handles to scrape, one per line.
+# Lines starting with # are ignored. Leading @ is stripped automatically.
+#
+# Replace the examples below with the handles you want to collect.
+
+elonmusk
+POTUS
+WhiteHouse
